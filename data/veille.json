@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T22:22:15.028Z",
+ "maj": "2026-12-21T02:01:37.833Z",
  "sources": [
   {
    "id": "gnews-twitch-fr",
@@ -11,16 +11,16 @@
   {
    "id": "gnews-streamers",
    "nom": "Google Actualités · streamers et streaming",
-   "statut": "ok",
-   "nb": 100,
-   "message": ""
+   "statut": "erreur",
+   "nb": 12,
+   "message": "HTTP 429"
   },
   {
    "id": "gnews-jeux-sorties",
    "nom": "Google Actualités · sorties jeux vidéo",
-   "statut": "ok",
-   "nb": 100,
-   "message": ""
+   "statut": "erreur",
+   "nb": 20,
+   "message": "HTTP 429"
   },
   {
    "id": "dexerto-fr",
@@ -67,29 +67,29 @@
   {
    "id": "gnews-createurs-twitch",
    "nom": "Google Actualités · créateurs de contenu Twitch",
-   "statut": "ok",
-   "nb": 27,
-   "message": ""
+   "statut": "erreur",
+   "nb": 18,
+   "message": "HTTP 429"
   },
   {
    "id": "gnews-streamers-youtubeurs",
    "nom": "Google Actualités · streamers et YouTubeurs",
-   "statut": "ok",
-   "nb": 15,
-   "message": ""
+   "statut": "erreur",
+   "nb": 12,
+   "message": "HTTP 429"
   },
   {
    "id": "gnews-monetisation",
    "nom": "Google Actualités · monétisation et revenus des streamers",
-   "statut": "ok",
-   "nb": 10,
-   "message": ""
+   "statut": "erreur",
+   "nb": 3,
+   "message": "HTTP 429"
   },
   {
    "id": "gnews-regles-twitch",
    "nom": "Google Actualités · règles, modération et sanctions Twitch",
    "statut": "ok",
-   "nb": 30,
+   "nb": 31,
    "message": ""
   },
   {
@@ -137,9 +137,9 @@
   {
    "id": "gnews-createurs-2",
    "nom": "Google Actualités · Inoxtag, Ponce, Locklear, Zerator",
-   "statut": "ok",
-   "nb": 100,
-   "message": ""
+   "statut": "erreur",
+   "nb": 20,
+   "message": "HTTP 429"
   },
   {
    "id": "gnews-createurs-3",
@@ -158,15 +158,15 @@
   {
    "id": "gnews-events-salons",
    "nom": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
-   "statut": "ok",
-   "nb": 100,
-   "message": ""
+   "statut": "erreur",
+   "nb": 20,
+   "message": "HTTP 429"
   },
   {
    "id": "gnews-events-esport",
    "nom": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
    "statut": "ok",
-   "nb": 40,
+   "nb": 41,
    "message": ""
   },
   {
@@ -236,7 +236,7 @@
    "id": "suivis-4",
    "nom": "Google Actualités · créateurs suivis : Etoiles, Ultia, MisterMV, Aminematue",
    "statut": "ok",
-   "nb": 40,
+   "nb": 39,
    "message": ""
   }
  ],
@@ -267,6 +267,15 @@
    "source": "Google Actualités · sorties jeux vidéo",
    "categorie": "alerte",
    "editeur": "JeuxVideo.com"
+  },
+  {
+   "titre": "Ce GTA-like à Paris mérite une seconde chance : retour sur une pépite culte de 2009",
+   "lien": "https://www.jeuxvideo.com/news/2121101/ce-gta-like-a-paris-merite-une-seconde-chance-retour-sur-une-pepite-culte-de-2009.htm",
+   "date": "2026-12-20T21:20:07.000Z",
+   "resume": "Avez-vous déjà escaladé la Tour Eiffel pour faire exploser un zeppelin nazi ? Non ? Dans ce cas, il est grand temps de rattraper votre retard. Sorti fin 2009, ce jeu vit aujourd'hui une seconde jeunesse bluffante sur Steam, et je peux vous…",
+   "source": "jeuxvideo.com",
+   "categorie": "actu",
+   "editeur": ""
   },
   {
    "titre": "« Astrid et Raphaëlle » s’impose, échec pour Inoxtag sur M6 - La lettre de l'audiovisuel",
@@ -996,15 +1005,6 @@
    "source": "Google Actualités · sorties jeux vidéo",
    "categorie": "alerte",
    "editeur": "JeuxVideo.com"
-  },
-  {
-   "titre": "Sony a menti sur la PS5 Pro ? 2 ans après sa sortie, on compare les déclarations avec les faits : 60 FPS, ray tracing...",
-   "lien": "https://www.jeuxvideo.com/news/2120822/sony-a-menti-sur-la-ps5-pro-2-ans-apres-sa-sortie-on-compare-les-declarations-avec-les-faits-60-fps-ray-tracing.htm",
-   "date": "2026-12-19T15:00:10.000Z",
-   "resume": "Deux ans après sa sortie à 799,99 €, la PS5 Pro a-t-elle tenu sa promesse de réunir 4K, 60 FPS et ray tracing sans compromis ? On fait le tri entre les déclarations de Sony et la réalité manette en main.",
-   "source": "jeuxvideo.com",
-   "categorie": "actu",
-   "editeur": ""
   },
   {
    "titre": "Pragmata n'était absolument pas fun à ses débuts, poussant Capcom à tirer la sonnette d'alarme",
@@ -2024,15 +2024,6 @@
    "editeur": "IGN France"
   },
   {
-   "titre": "XQc Turns Vibe Coding Into A Live Show, And AI Companies Are Joining The Stream - Net Influencer",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXM4ZXNCSHZRQXBYbFMweF9pRl9acm55RVRZc0xCMWY5aENpajR3LWN4dTJMUGxyZ1JqWUVJR2E4NkRCbUY5djVPVDhtdjk0cFZyR0p0c2tHWlNCQ2lXWnBJR3Nhc2JMU0tnX091dGpmSUM1dzRTWlM3UGRCTnhKX2VrQkdFZHVR?oc=5",
-   "date": "2026-12-16T21:24:34.000Z",
-   "resume": "XQc Turns Vibe Coding Into A Live Show, And AI Companies Are Joining The Stream Net Influencer",
-   "source": "Google Actualités · Twitch creators (international)",
-   "categorie": "createurs",
-   "editeur": "Net Influencer"
-  },
-  {
    "titre": "Twitch streamer Lacy says creators are switching to four-hour streams to make YouTube videos and save tim - The Times of India",
    "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNaUxPd081c1UwWW04VFpSZk1ISWYyVWxaOTVVb2J0MXFwOHVsSk9tdnRicXVmejhmTUtGM05sTXBzR3dkMnE2Z0REa2Y4aEtHNXRBNWp6Wno3aWg1RUtrWHJhTklEMHFRbG1rS25iY0tVQmQ3T1VSWnpyNTFEYVIxZ2JjZGU3YkpPLWpsc2lIQk1JSWQ4WXl5NFJJM0MyS1dRNUxSbTIwUEdQazJXX2wwNkNZeWdxR0paTkwtb1FVMnJCMjZEU2IwS0d3bFNLZ0YwV202UnpGd0hqbXB4S2dCZUthT2JjS2Fra0N4c21DdW1mSFlwaVNCcFRMOHdSSk1tc0NYNWlhTURSX21wR2xneU9xRE1uZ9IBmwJBVV95cUxNbVlQZEMtbGpnSnRidlczYm0wYjBWdHNGMTFwWnJSdVlyWXZDeDNMdEZvalBaS1FrckZqNElqZTZVZURIQ2IzTEljR19vaktBYW15dkVyZklwbkNaWWR1UV9DY1BmZ05DVFV5ZndUb0k1MWFfY3RoQ2FqS0ZRTi04XzZidklMZ0t",
    "date": "2026-12-16T20:35:00.000Z",
@@ -2348,15 +2339,6 @@
    "editeur": "Closer"
   },
   {
-   "titre": "Freeze Corleone et Gazo au DVM Show mercredi soir, avant leur projet commun « CODE NOIR » - Urban Hit",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOakxKRUR1dktGUXpQMDFqM0tQMl94eXZwak03S05PNU0xbXlyVDdRWDZYdFpMOEQ2cktFbWp2UmY2VnRzNFJJc21Yb29odk14MlJwMV9JREYwdFQ5RWN3WEc1Sm82MUN2eVd6LTdzdDJmUDBDNWRqRk9XckVzcjJha3lQTVVYRi1oWU5VN3daVUpPTXp4VlNzOFdPNDdBSFlyOXQ2OWRXR3JRTlFERC1KZ09BdVI?oc=5",
-   "date": "2026-12-15T13:04:00.000Z",
-   "resume": "Freeze Corleone et Gazo au DVM Show mercredi soir, avant leur projet commun « CODE NOIR » Urban Hit",
-   "source": "Google Actualités · marques et streamers (opérations, partenariats, soirées)",
-   "categorie": "evenements",
-   "editeur": "Urban Hit"
-  },
-  {
    "titre": "Streaming Twitch et Kick : comment cacher son IP et éviter les attaques DDoS en live - pro-gamer.fr",
    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tcl9yck9POFgxNm5uM1A4cm1LTEtudnpscUpMMHZqUUNSSjNHUmR2SVpDbnprQkJiRXVtOG1lTHE5TDQwNHFaQnRNNUtYWkdodkMxT3JMNmdLZ3NLalRZ?oc=5",
    "date": "2026-12-15T13:02:43.000Z",
@@ -2501,6 +2483,15 @@
    "editeur": "MétéoMédia"
   },
   {
+   "titre": "TimTheTatman Net Worth and the Rejected $15M Mixer Deal - Everything-PR",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnhkb2gzRkJ2bjdtb1cyTUhGU1FvdWtfeDNfSWNfMENwWVVDWTlFXzQ1YzBmX1dYVVg0dS1sT2h5NjhLSTJGNXdUWVp4TWNWRnpWV0tLVGhRc2xMOG1JamYzbm12WGhvanViUXl4UTdtR01SalJkZUZmdWlucF81TzFRa05Xa09WWnU5bkVGZ2VCMURJR1IxMUVXZVc5Z2pwQk85WjEzdjdBdEw3VkZ2ak93?oc=5",
+   "date": "2026-12-15T06:24:15.000Z",
+   "resume": "TimTheTatman Net Worth and the Rejected $15M Mixer Deal Everything-PR",
+   "source": "Google Actualités · Twitch creators (international)",
+   "categorie": "createurs",
+   "editeur": "Everything-PR"
+  },
+  {
    "titre": "10 livres blancs pour bien préparer 2027 : IA, GEO, influence, data…",
    "lien": "https://www.blogdumoderateur.com/livres-blancs-bien-preparer-2027/",
    "date": "2026-12-15T06:00:16.000Z",
@@ -2589,6 +2580,15 @@
    "source": "Blog du Modérateur (réseaux sociaux)",
    "categorie": "actu",
    "editeur": ""
+  },
+  {
+   "titre": "CS2 : mithR quitte JiJieHao et met sa carrière en pause - pro-gamer.fr",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MVko5WGtnRHB6Nk01RHB0cFk0Y1J0aHI0a0FEMmpaazZsSlB4S2IzMVJtQWRjSlMxRi15cG4zV1V5VGl6RERWVnhVajE3aVZPeWRwd2laQnEtNkE5SUYweG9hYw?oc=5",
+   "date": "2026-12-14T07:36:29.000Z",
+   "resume": "CS2 : mithR quitte JiJieHao et met sa carrière en pause pro-gamer.fr",
+   "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
+   "categorie": "evenements",
+   "editeur": "pro-gamer.fr"
   },
   {
    "titre": "5 formations pour devenir social media manager",
@@ -2699,15 +2699,6 @@
    "editeur": "Foro3D"
   },
   {
-   "titre": "Gala international Streaming Patinage artistique 1h40 2026 | CANAL+ Gabon - CANAL+",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1A3OG1Mci1hVDdqNnZfLXE2RG9tN201UklzOVhsa3JBTWg0d1VaUGt6VGEtMFBIWl9qYkNlRWhfWF9IeHBwU3VUNGZiQTJ3Vk45WmpoSE02WnJyd2liZ3hqd3kzWVFHeXQ2bEtPaktiMjg1ZGwzMk9qczR5VWh2SVczWlFYOU01NXpTbUdndjBtQkJudFU3ZDhKUQ?oc=5",
-   "date": "2026-12-12T14:34:34.000Z",
-   "resume": "Gala international Streaming Patinage artistique 1h40 2026 | CANAL+ Gabon CANAL+",
-   "source": "Google Actualités · créateurs suivis : Etoiles, Ultia, MisterMV, Aminematue",
-   "categorie": "decouverte",
-   "editeur": "CANAL+"
-  },
-  {
    "titre": "Hebdo Games : Game Awards, Bioshock, KOTOR, Legolas, ... (PC, PS4, PS5, Switch, Switch 2, Xbox One, Xbox Series) - MaXoE",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXVSVUVpc2QyZkZCTU0wcUwxUGxDaEJOa3BIQTZxTllETF9MT2l3VDBPWWdMbGNRNGV6TTZKc0NXY2ZIQUhieXJ0Q1A2UjdTQkkyazZKSjQyRkdIQmtzOE56UmF6cXRINnVOMDEwazg4Q0p2M2NyVGswaEdaNjdQYl94ZkxPTkM0R0ZSN2NNRUd3ci1uWDFPVDdIWTdZaEk?oc=5",
    "date": "2026-12-12T14:17:03.000Z",
@@ -2798,15 +2789,6 @@
    "editeur": "Yahoo Actualités"
   },
   {
-   "titre": "« La Karmine Corp c’est mon bébé » - 20 Minutes",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3MxaTBFRGNPdnR6NHNrNFlYMVM1b3Ytdk9iSmlqWjdnNWdidUVuQU82cHVuR1NNUXpVVklwbDBJaVRqS3RnUzJ0YlYydXNMM1g2aXMxN21rdURiLU5SdjhsUmNXTVhEajhYZFdPSFFuY2YxV3lUbm1NVm8yU2RodndZY2V4RjBaYUZzNlNHSHlGMVVrcFNiMDRMWFl0VHBzY21vWXhCTzZuSnk3Y0hPbjlGVUNqbXRpeHB5dDRLTURCbjRrR3h1UFVFbmdCa2lBM1BsRA?oc=5",
-   "date": "2026-12-12T08:32:00.000Z",
-   "resume": "« La Karmine Corp c’est mon bébé » 20 Minutes",
-   "source": "Google Actualités · Squeezie, Gotaga, Kameto, Michou",
-   "categorie": "createurs",
-   "editeur": "20 Minutes"
-  },
-  {
    "titre": "Marvel Rivals : Novi, critiquée, explique sa maladie rare - games.gg",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWVUclhwdWNuWGFmT3JfQkpJSlptY24tNXZmOENRaVA0Q2V6YlpTbENhbDVVeW01VEt2OHBUNWRWWjdnTnRhMXlyZE5Oa2NKOENVY0txWkVHTldFSEk4MUVCczhlYm5mMU1EQUFOZUVIR0RkTmxFcWNXbFpNWnZtdFRpVDYyZjNWeW5OeklRTERVRG1mQTl1UGJaX1d4a0dNWlByWXpfempMNGFtbmIwSUZvakhWMWRPVjgw?oc=5",
    "date": "2026-12-12T08:00:00.000Z",
@@ -2816,9 +2798,18 @@
    "editeur": "games.gg"
   },
   {
+   "titre": "« La Karmine Corp c’est mon bébé » - 20 Minutes",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3MxaTBFRGNPdnR6NHNrNFlYMVM1b3Ytdk9iSmlqWjdnNWdidUVuQU82cHVuR1NNUXpVVklwbDBJaVRqS3RnUzJ0YlYydXNMM1g2aXMxN21rdURiLU5SdjhsUmNXTVhEajhYZFdPSFFuY2YxV3lUbm1NVm8yU2RodndZY2V4RjBaYUZzNlNHSHlGMVVrcFNiMDRMWFl0VHBzY21vWXhCTzZuSnk3Y0hPbjlGVUNqbXRpeHB5dDRLTURCbjRrR3h1UFVFbmdCa2lBM1BsRA?oc=5",
+   "date": "2026-12-12T08:00:00.000Z",
+   "resume": "« La Karmine Corp c’est mon bébé » 20 Minutes",
+   "source": "Google Actualités · Squeezie, Gotaga, Kameto, Michou",
+   "categorie": "createurs",
+   "editeur": "20 Minutes"
+  },
+  {
    "titre": "L’emprise de Tencent se fait plus forte autour d’Ubisoft, l’éditeur d’«Assassin’s Creed» - Le Temps",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkJLUHVFc0Z2TGJ4VUlxUHRsT2g4T194eWs4dGJHZDF6OXRrc2JwUGdiei1vR1pvaV90Ykx4SDlQTkhXYXZxUXFjc3pZbjZMUHdqeW8tNElTUDBobHFCcnlFSkFBTGlWNTFjTkJ6TERSbkZNUzRYb2xsYmVRVUhLcHp6Q01VTDZ0QzZRdFpBdEkxM1BuX3h5enlCbFNqV1pzcHlkNzJwdVl3YmlFVFR4d2hBbFlCRUwweDVmWjhXejBwRzg?oc=5",
-   "date": "2026-12-12T06:04:00.000Z",
+   "date": "2026-12-12T08:00:00.000Z",
    "resume": "L’emprise de Tencent se fait plus forte autour d’Ubisoft, l’éditeur d’«Assassin’s Creed» Le Temps",
    "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
    "categorie": "evenements",
@@ -2834,13 +2825,13 @@
    "editeur": "Ecran total"
   },
   {
-   "titre": "Le Top 16 pour l'équipe Bessis - Fédération Française de Bridge",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TNTF3RmFvZDJkSFlIUFQ4TVlZX0hpS2RJb1dWbHVTUTBxbm9SYV9PSGJhNnlBUUpwNEhtVEZFMUZyNlg5Um1iZkFGRlNtMVhNbTljQXl2LWpWbkdaZTB1VXd4ZmoxdXVCeU9VQVpsS1ZCRHVNUTA2ZQ?oc=5",
-   "date": "2026-12-11T13:22:39.000Z",
-   "resume": "Le Top 16 pour l'équipe Bessis Fédération Française de Bridge",
-   "source": "Google Actualités · Twitch France",
-   "categorie": "alerte",
-   "editeur": "Fédération Française de Bridge"
+   "titre": "Pour Noël, E.Leclerc s’associe à Samuel Etienne pour un live Twitch - Les Gens d'Internet",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ01RcjBPTEpLYjh3WkVRU1NhbHhVS3BiZVk4a3dNX3lSVTdvRnBtOUFHLUhvUHhBMVhlR0o3bGd3bTF3MnU1elNQX21WbEVrR3BhZDV2TGdCVVVRNWZIUGpna0NJRjZvc0tsckFnbFlycThHV1RicElnZEJRSjEzdW1mbEhNcUxfNWthdl9zVVR5R3F2alR1SmRxcGNXRkNZQTQ5V9IBqgFBVV95cUxPUG5IUHdvRkJFVGJUajNTbDBqZjc5bWx2WDlJLWx5LUp6TGpobXI5cy1Sck9UZnNjY2ZyTDJNc01nYURKaTgwdGIxNFZ1SHJFaGRjYUxGdG9ybTktZ3dlRGJ4Y1hiaVJvb3lpTTE5UzVYc3dSRVVGa2ZScnZUZ3NpVWpHMG40MWhLVGhwSmlBNzEzZTJieDVIcUg2Q0sySElIOHVmamd3RnZiZw?oc=5",
+   "date": "2026-12-11T12:48:05.000Z",
+   "resume": "Pour Noël, E.Leclerc s’associe à Samuel Etienne pour un live Twitch Les Gens d'Internet",
+   "source": "Google Actualités · marques et streamers (opérations, partenariats, soirées)",
+   "categorie": "evenements",
+   "editeur": "Les Gens d'Internet"
   },
   {
    "titre": "🎥[News-Formation] Michou à la rencontre des Titis du PSG ! - Les Titis du PSG",
@@ -3005,15 +2996,6 @@
    "editeur": "Sudinfo"
   },
   {
-   "titre": "Kameto (Karmine Corp) : « On commence enfin à voir le bout du tunnel » - E.SPORT.FR",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3VBZ3dBM1ZHa2U5dTVaU3N5ZjlzVU02dnYxckZNN05LN3RNcVhGSy1Ua2d4UkcxbWloa2FzR0hIb3VOQ1VkQnBlTm8wYmhzUW55d1pzeThPTEhSdnlzZVJCRU9pNWI1ZzVTVEpwek1yMDQ2YVAxNjN4bGNlRWNaZzI1MVN0ZTNiazZSYWVPZkFRT2I4YmpPR0xlc1RyTWc?oc=5",
-   "date": "2026-12-09T13:00:00.000Z",
-   "resume": "Kameto (Karmine Corp) : « On commence enfin à voir le bout du tunnel » E.SPORT.FR",
-   "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
-   "categorie": "evenements",
-   "editeur": "E.SPORT.FR"
-  },
-  {
    "titre": "Twitch dévoile son Recap 2026 et annonce 17 milliards d’heures de visionnage - Les Gens d'Internet",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXgzU2pyY0hEYU5idlFGdXhPV05jSWpmSlYyX1hKaW9rekFFdDJxT2hEMUFXek90cy00SDJJc1lqeEl6NnNsVW5fcERQZ3hMRUFoLTk4V19sRVNIUTIwdFl4dEVmUFEwS2Y4a2pIYkxZOFFTVDB5N0ZBRXdqRVplMWFnajFaOENCX0NGZEJJY3g4M3EtYXVsd3ZiUXI4V0h1akxLalFIaGUyS1RrYVR1YUVR0gG3AUFVX3lxTE9jRm91bkFzTWoyWjNDcER4cmM0c0ZIeF9vdkxINk5TdWJ4N0pNSXF4S0NzTlBaZTF6RE9zMGVIQjE3Uy1UWm9wVkJjYnRodjlPWmlGZXRYNENBc3A4XzBYcFU4NDhVTTBYVXRpOHdoVWRzUHR5aE9VNHpSSTdzNS11TVlRMWtlaklwbEh4MjktZ01TWVlkNzREdnRKUzJYZ2FzUVQyNzFQUHRTaWY5Z21KVEVBdThGdw?oc=5",
    "date": "2026-12-09T08:00:00.000Z",
@@ -3095,15 +3077,6 @@
    "editeur": "Gagadget.com"
   },
   {
-   "titre": "Statistiques Twitch 2026 : Spectateurs, Temps de visionnage et Streamers - AFFiNCO",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdkRGeVFGQjg1Zl9GajRDM3YwdlROMFJ4OFRGbWY0N3o3N3hrRHRoR3BCX3FBMkwwQjVhY3BZMWVEZDZ4eUY1dlJIc29SYWp6cWdV?oc=5",
-   "date": "2026-12-08T10:01:30.000Z",
-   "resume": "Statistiques Twitch 2026 : Spectateurs, Temps de visionnage et Streamers AFFiNCO",
-   "source": "Google Actualités · Twitch, YouTube et Kick",
-   "categorie": "createurs",
-   "editeur": "AFFiNCO"
-  },
-  {
    "titre": "YouTube, Instagram, Twitch... Au Royaume-Uni, des dizaines de réseaux sociaux seront interdits aux moins de 16 ans dès mai 2027 - franceinfo",
    "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZU5tMnV2bUN4WlB1Z21Qd3RuSHhCTlBlOXA4XzNQNDh2NjJQa0RNS084WWljNlBzRFAwZVZ0WU1OWTF5Z3JXUmJReHRMQWlzMDgwaV9RaGVteVdfQlVFbXVpaUZpMFJiclNiY1pRM2t0N1FwMWZJa3dnSXJrakl5b05ZdFp3bDRSblNnSHlNVzVOTmpyMG1vSHJEN3hQMzNLNmxwdWp6VndVeFpiRGtMR3h4d3JNT1pvTGhvYXh1RWNXR0RGWGVVZC1XZlctVmVuNUh5clIwVTVGc3lFbnBnSy1RckRwdHZEc3BCOTF0ZGVGMWlvaVJCcU5RamJ5aUNlYngtS0dDYXhJZ3VVeVMyOG5acGctNzNv?oc=5",
    "date": "2026-12-08T08:00:00.000Z",
@@ -3140,6 +3113,15 @@
    "editeur": "01net.com"
   },
   {
+   "titre": "Statistiques Twitch 2027 : Spectateurs, Temps de visionnage et Streamers - AFFiNCO",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdkRGeVFGQjg1Zl9GajRDM3YwdlROMFJ4OFRGbWY0N3o3N3hrRHRoR3BCX3FBMkwwQjVhY3BZMWVEZDZ4eUY1dlJIc29SYWp6cWdV?oc=5",
+   "date": "2026-12-08T08:00:00.000Z",
+   "resume": "Statistiques Twitch 2027 : Spectateurs, Temps de visionnage et Streamers AFFiNCO",
+   "source": "Google Actualités · Twitch, YouTube et Kick",
+   "categorie": "createurs",
+   "editeur": "AFFiNCO"
+  },
+  {
    "titre": "Comment obtenir son Twitch Recap 2026 - Dexerto.fr",
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa3ZvczYwVUNxM1BZSllTaVBMLUlYcUtkS25HeTJIVzZpRlFhOEpBYUtUN1hYWm5BaDBQaWx1S0RDSDhtaTEzVzFCQThxUGN0LUZTVFRfZDM3Z01nd1A0bGxXM3FqRXBZRHhFUFVqTUg1cWpZSXFhem9GeWJQbG1Eag?oc=5",
    "date": "2026-12-08T08:00:00.000Z",
@@ -3156,6 +3138,15 @@
    "source": "Google Actualités · marques et streamers (opérations, partenariats, soirées)",
    "categorie": "evenements",
    "editeur": "Urban Hit"
+  },
+  {
+   "titre": "DERRIÉRE LA MUSIQUE DE RAYMAN ft. Christophe Héral & Charlie Atanasyan | Rayman Legends Retold - YouTube",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhbmIwMml1RUY2MEpOektFWDhlSWU1X0Y2UG0yZWpnRkxwYkNVeDJTS3Y4VUN6TW5tc2paT3RFVzFBVFdPbHpWc2hwZ2RldkNlemZTenhB?oc=5",
+   "date": "2026-12-08T08:00:00.000Z",
+   "resume": "DERRIÉRE LA MUSIQUE DE RAYMAN ft. Christophe Héral & Charlie Atanasyan | Rayman Legends Retold YouTube",
+   "source": "Google Actualités · créateurs suivis : Etoiles, Ultia, MisterMV, Aminematue",
+   "categorie": "decouverte",
+   "editeur": "YouTube"
   },
   {
    "titre": "Les piñata sont arrivées. À vous de frapper. - Twitch Blog",
@@ -3660,6 +3651,15 @@
    "source": "Google Actualités · créateurs suivis : Inespnj, PunisherEnLive, Mawkzy, Mastu",
    "categorie": "decouverte",
    "editeur": "Dosya Haber"
+  },
+  {
+   "titre": "Allianz France sensibilise les communautés gaming au cyberharcèlement sur Twitch - J'ai un pote dans la com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdl9LcDk4UUp0TWszYUc4VUIxaFA3UDVCbllGZ0F0NjFFQ2RBQXJmS2I5UVBFQnlMWGVGLWlPYmh2U3YzSklmcmwxRjJucWF2STZLQTd0MEQ4UUtoWGIydVhkVkhlYnh2MTZXYVFkdGtnU3lrYWlzOVJfM2VmX1E4MFc0c3gyUVVkNkIzMmEwZmJFcEJ1NkswU0VTT056S2wtSU5Cdw?oc=5",
+   "date": "2026-11-25T08:00:00.000Z",
+   "resume": "Allianz France sensibilise les communautés gaming au cyberharcèlement sur Twitch J'ai un pote dans la com",
+   "source": "Google Actualités · Twitch France",
+   "categorie": "alerte",
+   "editeur": "J'ai un pote dans la com"
   },
   {
    "titre": "On vous explique pourquoi les créateurs de contenus contestent les règles de pluralisme que l'Arcom veut leur imposer pour la présidentielle de 2027 - franceinfo",
