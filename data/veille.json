@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T19:45:18.308Z",
+ "maj": "2026-12-27T23:51:08.610Z",
  "sources": [
   {
    "id": "gnews-twitch-fr",
@@ -74,9 +74,9 @@
   {
    "id": "gnews-streamers-youtubeurs",
    "nom": "Google Actualités · streamers et YouTubeurs",
-   "statut": "ok",
-   "nb": 10,
-   "message": ""
+   "statut": "erreur",
+   "nb": 8,
+   "message": "HTTP 429"
   },
   {
    "id": "gnews-monetisation",
@@ -89,7 +89,7 @@
    "id": "gnews-regles-twitch",
    "nom": "Google Actualités · règles, modération et sanctions Twitch",
    "statut": "ok",
-   "nb": 30,
+   "nb": 29,
    "message": ""
   },
   {
@@ -103,7 +103,7 @@
    "id": "gnews-creators-en",
    "nom": "Google Actualités · Twitch creators (international)",
    "statut": "ok",
-   "nb": 60,
+   "nb": 61,
    "message": ""
   },
   {
@@ -138,7 +138,7 @@
    "id": "gnews-createurs-2",
    "nom": "Google Actualités · Inoxtag, Ponce, Locklear, Zerator",
    "statut": "ok",
-   "nb": 88,
+   "nb": 87,
    "message": ""
   },
   {
@@ -173,7 +173,7 @@
    "id": "gnews-events-marques",
    "nom": "Google Actualités · marques et streamers (opérations, partenariats, soirées)",
    "statut": "ok",
-   "nb": 5,
+   "nb": 6,
    "message": ""
   },
   {
@@ -215,7 +215,7 @@
    "id": "suivis-1",
    "nom": "Google Actualités · créateurs suivis : Inespnj, PunisherEnLive, Mawkzy, Mastu",
    "statut": "ok",
-   "nb": 3,
+   "nb": 2,
    "message": ""
   },
   {
@@ -242,6 +242,42 @@
  ],
  "items": [
   {
+   "titre": "Résumé de Montpellier Hérault Rugby - Aviron Bayonnais - J13 - 2026-2027 | Top 14 - Site Officiel - Top 14",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWFmSUtoNDNEaGhJa0VZOE5iTGFiTDBhVFdpdDlOZkNXN19BbDdONkpzLTdXdVVWT0NPSVVOY1pEZG5oMlI4UFlDeDR5YUpVdXN5a1Z5bF9LbTY3M2hFb3ZUY2hzbjN3OGYxU1BHLWQwUldnTzdvU1hfQWlUR1NyaFFoSWNaaTlFOHV0WGlwLVZjdU4ycnZ3Vw?oc=5",
+   "date": "2026-12-27T22:06:54.000Z",
+   "resume": "Résumé de Montpellier Hérault Rugby - Aviron Bayonnais - J13 - 2026-2027 | Top 14 - Site Officiel Top 14",
+   "source": "Google Actualités · Domingo, Maghla, Doigby, Jiraya",
+   "categorie": "createurs",
+   "editeur": "Top 14"
+  },
+  {
+   "titre": "Le digne héritier de Mass Effect, Exodus, propose une démo gratuite de plus d'une heure et voici comment les joueurs l'ont exploité - JeuxVideo.com",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc3Fad0ZtclpuMnN2ckt0UGUzWFRKdVl6bkJuNHVsdnJvanpsWWxXQV9uTS1MTV9Cbm9WVkhsdHZYVUlVRVlZcDBEWXljaXBoVEM0LVJZUG5VZDRTc2FtMUw4dnRyTEFYSkdKTnpZYXI5S1BSTVhHODlDMXFIcV9nZjdkU1UwZHpoNF83YXRXanFES2NiamFxaXc1V3R1VWdZdW5hTFcyU0U1SHNZU21QYUJNeFE3UXROdUlfTEpQYVRkbGxzaWxRWHRZV1NYSEtFbU91NWx6NzdNRnJ5SENXLU81Ym9UVHJpUG0yMFEzNVAyUkdnVEZYRzdzc3pUQkhoemc?oc=5",
+   "date": "2026-12-27T21:20:07.000Z",
+   "resume": "Le digne héritier de Mass Effect, Exodus, propose une démo gratuite de plus d'une heure et voici comment les joueurs l'ont exploité JeuxVideo.com",
+   "source": "Google Actualités · sorties jeux vidéo",
+   "categorie": "alerte",
+   "editeur": "JeuxVideo.com"
+  },
+  {
+   "titre": "Le digne héritier de Mass Effect, Exodus, propose une démo gratuite de plus d'une heure et voici comment les joueurs l'ont exploité",
+   "lien": "https://www.jeuxvideo.com/news/2121636/le-digne-heritier-de-mass-effect-exodus-propose-une-demo-gratuite-de-plus-d-une-heure-et-voici-comment-les-joueurs-l-ont-exploite.htm",
+   "date": "2026-12-27T21:20:07.000Z",
+   "resume": "À quelques mois de sa sortie, Exodus permet déjà aux amateurs de science-fiction de s'essayer à son univers. Les développeurs se sont amusés à compiler les statistiques de cette première escapade spatiale, et certains comportements rappell…",
+   "source": "jeuxvideo.com",
+   "categorie": "actu",
+   "editeur": ""
+  },
+  {
+   "titre": "Twitch streamer Lacy accuses rival clipping company of paying people to spread false claims about Reach - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWTFULVNnWHpoQ1l3dkV6Y2h5eUFzckVxSGRHWS1tRHo4eUowZnVycmxQcmZidERuVFU4ZjhNZ19ZV196NXVScXpsdUlZV1NMSmhLcnhtY0J2X1htdV80RTNpTGJhXzlVanNlbzc0cFBMbmpmQWNoS2w0SnNFbUF0czdYNXdOb0NXeFdOMFpfNGJVT2I2QnZMckJ5UHhfbXpwZ2hGVlVzcGFNbWhla2RQeWdVQ0hfTXFDYi11Y2pQbW9kTklSMVJvOUlhQ0FkS0FCV3UyV1l0QTkxaERQS1pPcFp3NXdCZUlOT2xZdFpUMG5kSmxGQ05mMlN2QXZPdEh4OF9oODRNSkZBcmtpVDItTDhR0gGXAkFVX3lxTFBWOVZfQjZCbVZ0X1JiVGdlOTBRblRzQVRBeVR2bVFTNW0xZ21JVTVHR21NRjROTHQwRVh4STh3Tmh4MVU5Q2hRVHVYbnYwUkZKeURWVFBYeDUydVltOVgzRzM0ZzE2YnpMRUtLVEpwckJNZEZUU2xvNXJyNXVIYmJEUkx0MGhHc21ZZlh",
+   "date": "2026-12-27T19:45:00.000Z",
+   "resume": "Twitch streamer Lacy accuses rival clipping company of paying people to spread false claims about Reach The Times of India",
+   "source": "Google Actualités · Twitch creators (international)",
+   "categorie": "createurs",
+   "editeur": "The Times of India"
+  },
+  {
    "titre": "Les 10 jeux vidéo les plus attendus de 2027 - 4WeAreGamers",
    "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ETzZaYTZPakFOUnBwWVhrWkFNX2ZESkczRmR3NkUtRHRoM29JWGpHUVZBaVd0TU9oajY4WE9MTTZVR0NpdHhUeF91VERVWmpNRE1uU3h4WGRlRU9VSHFxU2U5RjVxSTRLZlhBRUNjUkxBZw?oc=5",
    "date": "2026-12-27T19:36:23.000Z",
@@ -251,6 +287,15 @@
    "editeur": "4WeAreGamers"
   },
   {
+   "titre": "« Il n'y aura plus jamais rien de tel » : GTA 6 pourrait bien marquer la fin d'une époque dans l'industrie du jeu vidéo",
+   "lien": "https://www.jeuxvideo.com/news/2121666/il-n-y-aura-plus-jamais-rien-de-tel-gta-6-pourrait-bien-marquer-la-fin-d-une-epoque-dans-l-industrie-du-jeu-video.htm",
+   "date": "2026-12-27T19:10:06.000Z",
+   "resume": "Sorti le 19 novembre 2026 sur PS5 et Xbox Series, Grand Theft Auto VI n’est pas seulement le plus grand succès de l’histoire du divertissement. Pour de nombreux développeurs, ce colosse de Rockstar Games incarne surtout l’apogée et le chan…",
+   "source": "jeuxvideo.com",
+   "categorie": "actu",
+   "editeur": ""
+  },
+  {
    "titre": "Beast of Reincarnation : le bilan lucide de Game Freak - pro-gamer.fr",
    "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kMG5uUnlBSlo1LVJWanE3S0QySnBCUkV4dG1sSElvWlZ0VV8zSGhUWjhseGR4WGxKazhWcHdKMlBfc0RILWNjbHAxZXEwLWRJTzdYenI4dWZUV1BnLXMxZzVTanMtLWt5YkVXSg?oc=5",
    "date": "2026-12-27T18:45:27.000Z",
@@ -258,6 +303,24 @@
    "source": "Google Actualités · sorties jeux vidéo",
    "categorie": "alerte",
    "editeur": "pro-gamer.fr"
+  },
+  {
+   "titre": "Carte de CMLL Domingo Familiar du 27 décembre 2026 - Catch-Newz",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRFcC1xRWJUYTVSVk9nb2t4aTZYUy1xYWNZSlNNV3AwSEVHVUgxQTBTUjhZQ1JZRV9MUU1aWmYxanBlcW9ydUtLdW8wTU9lNjBaQ1BFZXl6WmhsS296RDVyZk5HR2dVdTBfUzFjY2hLTmpaUkpseEQ1YVVhak9VTUFSYzRTSjhtVVFPOWlsR1hJSWNVM3Y0M3d2aFFkdkE?oc=5",
+   "date": "2026-12-27T18:31:32.000Z",
+   "resume": "Carte de CMLL Domingo Familiar du 27 décembre 2026 Catch-Newz",
+   "source": "Google Actualités · Domingo, Maghla, Doigby, Jiraya",
+   "categorie": "createurs",
+   "editeur": "Catch-Newz"
+  },
+  {
+   "titre": "Sneako Claims Twitch Streamers Are 'Shilling For AI' Right After Twitch Named A New CEO - NDTV Sports",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVNNcXp0RjNSb0RKZTIwUFItdXN5SzZnbmRFTEV5N2ZrbUpGTUNUakpiVHhZV3J3T0ZHLTFyNlFPdmVOTkFaN0FBdm9URWhfdjU4TFNqM1Y0Mk5CS3p1V0dCRGR1bHlybDg3eExhTTd5TnhqVTFtSnVNazBUVmhaTkNXSDRfUm5WcFpDZ0ozNnhMYzUwbTNXalEzZXpoTWMyVzE3TmdraHMyYXVLRUVtVkpmY3QyNUpVUXRSZkczeUxfZzMtb2dmblBVX0JaVFE?oc=5",
+   "date": "2026-12-27T18:28:21.000Z",
+   "resume": "Sneako Claims Twitch Streamers Are 'Shilling For AI' Right After Twitch Named A New CEO NDTV Sports",
+   "source": "Google Actualités · Twitch creators (international)",
+   "categorie": "createurs",
+   "editeur": "NDTV Sports"
   },
   {
    "titre": "Les plus grands événements vidéoludiques de 2026 - 2e partie: le retour de certaines franchises, TES VI: Sentinel, Ubisoft et bien plus encore - EGW.News",
@@ -285,6 +348,24 @@
    "source": "jeuxvideo.com",
    "categorie": "actu",
    "editeur": ""
+  },
+  {
+   "titre": "« La définition du temps perdu » : après trois ans sur GTA 6, l’acteur de Kordell Grant tacle les adultes qui jouent aux - pro-gamer.fr",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13RHp4eE8tRnN5YmdaU2hZUHJhLWF5UF80NW1LZUhXZUVLRk5PNklpZzFqdzE2Nlc0aWRjRGw2TlItczBuMzRVb1NDRjgxRTJGN0phbEtMdG5LVVlHVllGZk5GTUZnc19R?oc=5",
+   "date": "2026-12-27T17:38:59.000Z",
+   "resume": "« La définition du temps perdu » : après trois ans sur GTA 6, l’acteur de Kordell Grant tacle les adultes qui jouent aux pro-gamer.fr",
+   "source": "Google Actualités · sorties jeux vidéo",
+   "categorie": "alerte",
+   "editeur": "pro-gamer.fr"
+  },
+  {
+   "titre": "Kingdom Come: Deliverance II : trois prix aux Czech Game Awards - www.fpsnews.net",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmV3ZHBGS0M3dExXaWV1RUY1bElfUWRIckM4enRsd0JhQkZzWEF5U3BUT1ZyU2Y1ODZqWFRkMkZfYUVhOGU4bEtfQWVPUWFGaXBLbW00UEZyVUFDX2dzYW1IUEhJai1vNjBtdF9DRHpkYXZyeU04YlJfSVUxb3NXZU9Uc0pYTmEybE9DMGZONUxZVzVjd1Rpb3NyM2RoRWdvbkY4MF9JNkZYcnVvU2kwNy1B?oc=5",
+   "date": "2026-12-27T17:28:07.000Z",
+   "resume": "Kingdom Come: Deliverance II : trois prix aux Czech Game Awards www.fpsnews.net",
+   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
+   "categorie": "evenements",
+   "editeur": "www.fpsnews.net"
   },
   {
    "titre": "Ubisoft réduit le budget de l'esport dans Rainbow Six Siege pour en \"assurer la pérennité\"",
@@ -348,6 +429,15 @@
    "source": "Google Actualités · sorties jeux vidéo",
    "categorie": "alerte",
    "editeur": "pro-gamer.fr"
+  },
+  {
+   "titre": "Jeux les plus streamés sur Twitch aujourd'hui - games.gg",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Tb3AtVUtaaDBGVWgxMmhmUXdueF8tQWJkSF9aOFRHVzBSbHowVnlZN2tXb1ZmU28tcEtOQndpN1ZhZWdzb19YdEpNRjJ4Z1hVWGpLOQ?oc=5",
+   "date": "2026-12-27T15:07:55.000Z",
+   "resume": "Jeux les plus streamés sur Twitch aujourd'hui games.gg",
+   "source": "Google Actualités · règles, modération et sanctions Twitch",
+   "categorie": "createurs",
+   "editeur": "games.gg"
   },
   {
    "titre": "Des voix au ras du sol avec la nouvelle barre de son Samsung",
@@ -512,15 +602,6 @@
    "editeur": ""
   },
   {
-   "titre": "5 Etoiles - Télépro",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55MEZIQ2VOVkJEc3hpTF85VUdaSFJHaDA1LUpNUEhaRWxMY0h0SkE0Z2ZZMWhMa2x1blNqbmdJT0ZudmFBUDJ6dW80eEprcTBmVkZmcWtYRHlvUnVLenFlUEpNNkxMQQ?oc=5",
-   "date": "2026-12-27T10:19:18.000Z",
-   "resume": "5 Etoiles Télépro",
-   "source": "Google Actualités · créateurs suivis : Etoiles, Ultia, MisterMV, Aminematue",
-   "categorie": "decouverte",
-   "editeur": "Télépro"
-  },
-  {
    "titre": "Super Brawl Galaxy : ce projet de fan envoie les combattants de Smash Bros. dans les planètes de Super Mario Galaxy",
    "lien": "https://www.gamekult.com/actualite/super-brawl-galaxy-ce-projet-de-fan-envoie-les-combattants-de-smash-bros-dans-les-planetes-de-super-mario-galaxy-3050873654.html",
    "date": "2026-12-27T10:19:00.000Z",
@@ -591,15 +672,6 @@
    "source": "Journal du Geek",
    "categorie": "actu",
    "editeur": ""
-  },
-  {
-   "titre": "« Halo » et « Warcraft » : Xbox et Skydance misent sur le jeu vidéo pour conquérir le cinéma et les séries - 20 Minutes",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWlsVkU1b3d4SU5wLV9abHhHekRBbmQ5elFQejdsa0tKSklkYmFkdVNNeTZ0ellHMWIxcS1heE1fck90X2lkc2VvY0lRcDRKbkNUUEEyYW5hXzhYeVlYUW44MXRGWElxSnhTcHpXRFd6WURXd294OHhhbHZvMG5RdmdSNVZWU1k2UFRPWVgwaG1rRVQyNEdsak50VDZzSk5Qd3VmbE05cC12a1N1QzdZZlh2WTRzVGRfNDBVNnQzRUhwYkQ0REFj?oc=5",
-   "date": "2026-12-27T09:02:00.000Z",
-   "resume": "« Halo » et « Warcraft » : Xbox et Skydance misent sur le jeu vidéo pour conquérir le cinéma et les séries 20 Minutes",
-   "source": "Google Actualités · sorties jeux vidéo",
-   "categorie": "alerte",
-   "editeur": "20 Minutes"
   },
   {
    "titre": "GOG rend définitivement gratuit ce jeu PC sorti en 2023 et particulièrement apprécié des joueurs - La Crème Du Gaming",
@@ -908,15 +980,6 @@
    "editeur": ""
   },
   {
-   "titre": "Les 12 jeux vidéo japonais les plus attendus de 2027 : dates, plateformes et prix - FuransuJapon",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTTHpCNWstR2k0c182OVJnVjdFZGV6cTlveGNHVkx0ZHpLQURrR2htN1lTT1RaTWpfMlB2X3kxcWxoTGJqbGJtVzczZHI5ZzhaY0Nsc1J2YlNSZTh6QjV5dHZGNmFrdUhrQVpuWTM0TnZPTTlYQ0lsODFn?oc=5",
-   "date": "2026-12-26T13:15:00.000Z",
-   "resume": "Les 12 jeux vidéo japonais les plus attendus de 2027 : dates, plateformes et prix FuransuJapon",
-   "source": "Google Actualités · sorties jeux vidéo",
-   "categorie": "alerte",
-   "editeur": "FuransuJapon"
-  },
-  {
    "titre": "« 123456 » redevient le mot de passe le plus courant en France, on vous a négocié une remise pour essayer autre chose",
    "lien": "https://www.numerama.com/cyberguerre/2407217-123456-redevient-le-mot-de-passe-le-plus-courant-en-france-on-vous-a-negocie-une-remise-pour-essayer-autre-chose.html",
    "date": "2026-12-26T13:15:00.000Z",
@@ -1025,15 +1088,6 @@
    "editeur": ""
   },
   {
-   "titre": "Les pépites cachées de la GameCube que tout le monde a oubliées (et qui méritent un retour)",
-   "lien": "https://www.jeuxvideo.com/news/2118048/les-pepites-cachees-de-la-gamecube-que-tout-le-monde-a-oubliees-et-qui-meritent-un-retour.htm",
-   "date": "2026-12-26T09:30:09.000Z",
-   "resume": "Si la GameCube doit sa réputation aux indémodables Super Smash Bros. Melee et Mario Kart: Double Dash!!, son catalogue recèle une poignée de productions audacieuses injustement reléguées au second plan. De l'horreur psychologique d'Eternal…",
-   "source": "jeuxvideo.com",
-   "categorie": "actu",
-   "editeur": ""
-  },
-  {
    "titre": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout",
    "lien": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
    "date": "2026-12-26T09:11:24.000Z",
@@ -1106,15 +1160,6 @@
    "editeur": ""
   },
   {
-   "titre": "Quel est le jeu PS1 le plus impressionnant visuellement qui a poussé la console dans ses derniers retranchements ?",
-   "lien": "https://www.jeuxvideo.com/news/2121585/quel-est-le-jeu-ps1-le-plus-impressionnant-visuellement-qui-a-pousse-la-console-dans-ses-derniers-retranchements.htm",
-   "date": "2026-12-26T07:40:06.000Z",
-   "resume": "Quels jeux ont poussé la PS1 dans ses derniers retranchements ? De Vagrant Story à Crash Bandicoot 3, décryptage des astuces techniques qui ont permis à quatre références absolues de faire oublier les limites d'une console pourtant dépassé…",
-   "source": "jeuxvideo.com",
-   "categorie": "actu",
-   "editeur": ""
-  },
-  {
    "titre": "Vous avez reçu de l’argent ou une carte cadeau à Noël ? Ne faites pas cette erreur",
    "lien": "https://www.numerama.com/tech/2147747-vous-avez-recu-de-largent-ou-une-carte-cadeau-a-noel-ne-faites-pas-cette-erreur.html",
    "date": "2026-12-26T07:00:00.000Z",
@@ -1156,24 +1201,6 @@
    "date": "2026-12-26T01:47:00.000Z",
    "resume": "Derniers séismes, Santo Domingo, République dominicaine, pendant les derniers 30 jours Volcano Discovery",
    "source": "Google Actualités · Domingo, Maghla, Doigby, Jiraya",
-   "categorie": "createurs",
-   "editeur": "Volcano Discovery"
-  },
-  {
-   "titre": "Star Wars KOTOR a mal vieilli : le remake va tout changer",
-   "lien": "https://www.jeuxvideo.com/news/2121628/star-wars-kotor-a-mal-vieilli-le-remake-va-tout-changer.htm",
-   "date": "2026-12-25T21:20:09.000Z",
-   "resume": "KOTOR a redéfini le RPG à sa sortie et demeure l'une des meilleures adaptations vidéoludiques de Star Wars. Hélas, même les légendes de la galaxie finissent par prendre un coup de vieux. Son remake s'apprête à bousculer (presque) toutes se…",
-   "source": "jeuxvideo.com",
-   "categorie": "actu",
-   "editeur": ""
-  },
-  {
-   "titre": "Séisme très faible mag. 2.7 - Villalba, 24 km au nord-est de Ponce, Ponce, Porto Rico, Friday, 25 Dec 2026, à 01:06 (Heure Puerto_Rico) - Volcano Discovery",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmI5UTNJeDRaZmZIR0VzOGpIVXA2eEpza1lfamQtcFNNNXZqaEpVLUtYQ2dENTVDUVlTbVhwRWJQYm9TdFBfMkdMLUVhTkdTT2pneWNoY0dPTHdYV2djaTFIWWNlaU5NdVY0cUFZUFBEYkFST3AwTzl6elZoSDBtb1UyUjBUUV9zS0lzNjdQekhUdzdCbnlUbHN4bTRONmxuSHBTMFBuOUQtb1FIcUEw?oc=5",
-   "date": "2026-12-25T17:48:08.000Z",
-   "resume": "Séisme très faible mag. 2.7 - Villalba, 24 km au nord-est de Ponce, Ponce, Porto Rico, Friday, 25 Dec 2026, à 01:06 (Heure Puerto_Rico) Volcano Discovery",
-   "source": "Google Actualités · Inoxtag, Ponce, Locklear, Zerator",
    "categorie": "createurs",
    "editeur": "Volcano Discovery"
   },
@@ -1248,15 +1275,6 @@
    "source": "Dexerto FR",
    "categorie": "actu",
    "editeur": ""
-  },
-  {
-   "titre": "Jeux les plus streamés sur Twitch aujourd'hui - games.gg",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Tb3AtVUtaaDBGVWgxMmhmUXdueF8tQWJkSF9aOFRHVzBSbHowVnlZN2tXb1ZmU28tcEtOQndpN1ZhZWdzb19YdEpNRjJ4Z1hVWGpLOQ?oc=5",
-   "date": "2026-12-25T15:07:48.000Z",
-   "resume": "Jeux les plus streamés sur Twitch aujourd'hui games.gg",
-   "source": "Google Actualités · règles, modération et sanctions Twitch",
-   "categorie": "createurs",
-   "editeur": "games.gg"
   },
   {
    "titre": "Toutes les scènes exclusives à la série Harry Potter, inventées rien que pour les épisodes",
@@ -1457,15 +1475,6 @@
    "editeur": ""
   },
   {
-   "titre": "Ninja PR Strategy: Net Worth, Mixer Deal and Twitch - Everything-PR",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDItWGl6UE5xMVF3YlUwejlkVmVHOUdCTjZnZHlMUGgwdFJhTGg4R2lZbVhVbjQ2Z0ZnRkszSTJsYkhwb1U2cFFMOUFpN3RUTEJjSUYtMDUwRjBKT0xsVG1pNWxQbkwwWUNqMVBoMWxzb3dLNkdqMUljbHVxdTBjanJXckZmNEJHS1cw?oc=5",
-   "date": "2026-12-24T15:09:11.000Z",
-   "resume": "Ninja PR Strategy: Net Worth, Mixer Deal and Twitch Everything-PR",
-   "source": "Google Actualités · Twitch creators (international)",
-   "categorie": "createurs",
-   "editeur": "Everything-PR"
-  },
-  {
    "titre": "Resident Evil Requiem Échos de Spencer : date de sortie, histoire et précommandes",
    "lien": "https://www.dexerto.fr/jeux-video/resident-evil-requiem-echos-de-spencer-informations-1668017/",
    "date": "2026-12-24T15:00:12.000Z",
@@ -1583,6 +1592,15 @@
    "editeur": "Next Stage"
   },
   {
+   "titre": "How much did top Twitch streamers make in 2020? NICKMERCS, xQc, more - Dexerto",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRVdtcGpnSVdIdmhoRWo2bjFZYUdtZzZaNnFrWnplRDREcXNHV2s3RzNVLVVUNHliZjIxVkJURVVTWF9UNm5Za2Q0bkhiV1ZENDlkYi1sWG9NSkFLT1lTUnRqYW5RMmllUDNJMzBnekJVekZqQ0FwZ0RKcEZ1NzNTUFlTNFE5WGVuY1V4ZVU3U2wyYlpxMjdtdEpUX2xEajZ1N3FyWWxfZjFKRDVucjlzMk93?oc=5",
+   "date": "2026-12-24T08:00:00.000Z",
+   "resume": "How much did top Twitch streamers make in 2020? NICKMERCS, xQc, more Dexerto",
+   "source": "Google Actualités · Twitch creators (international)",
+   "categorie": "createurs",
+   "editeur": "Dexerto"
+  },
+  {
    "titre": "Symfuhny beats Aydan, Scump, more in Warzone Twitch viewership after Urzikstan launch - Dexerto",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZkdMWHVsTGpXX3dCdURZNGROTE1pZ0pJRFo5OVROa2QxMF9sQWhxa3lFbXd6WS1VOVJKT3loMHJJbkFhTlA3MWZsWDluVGYwd05ZLUN6WEZGcVpWbWFWVHlLajdYSjhNZDJuZHAyVnI0Q2ZCUjU2VkpMX0lGYWx6NlFVSXpndXVvWHdBNEY3dDV2SmVoUEZHU291NmhKdk9qbjRiZmg2UzFTN0xfY2Z4MUlKWUhuY21Od1Y1ajllazFuX2owUW9zaQ?oc=5",
    "date": "2026-12-24T08:00:00.000Z",
@@ -1601,6 +1619,15 @@
    "editeur": "Dexerto"
   },
   {
+   "titre": "Un nouveau personnage original pour le jeu Kocchi Katsu Shika Kameari Kōen-mae Hashutsujo ~Ryō-san no Shōtengai Monogatari ~ - Big N",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMjZfeFI2TFBCN19nZGtmRVJwVjlGZWw2TU9uNkItdm9jdldXeGczbGQtUDlhazBSVFFsaHR3ZGxnbU0zcGVZYk9kT1AxZ25vMk5TakFvT1FnbzVlbXZ4eU5IVnZrODM0ai0wRHdYRTNIOVJYYlRIVHVFYWI0NE9QUHFTemVDbkdRaDE1T19UcDVoY19panVHVy1qWVhaOXZubWJoWU1Ubks1VEtzSFJfWnFidjhfQUxOOHVFdWM3bnZCQ3pUa1gxb2ZLcGlaV2N2VmpyTE9n?oc=5",
+   "date": "2026-12-24T07:10:21.000Z",
+   "resume": "Un nouveau personnage original pour le jeu Kocchi Katsu Shika Kameari Kōen-mae Hashutsujo ~Ryō-san no Shōtengai Monogatari ~ Big N",
+   "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
+   "categorie": "evenements",
+   "editeur": "Big N"
+  },
+  {
    "titre": "Follow (us) TheTurks for more 😂💚🍿 I love this video 😂 Kai Cenat, a popular Twitch streamer and content creator, made headlines with his “pris #FirstVideoChallenge #CaughtOnCamera - NewsBreak: Loc…",
    "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQU0RRZWs2UnoyNlBzS2dBcDdQMklfWFZKN1JHUUQ1T1Q4ZmtxaE9WOEJJT0xGdVduQkJWdUVjdnBFUTFjTk1MNVhWSTFvcnFURzZVSUtCMVZiM01aaUZCYWhMZFBvSUpUVFB4TlMtOTZNR0NxaGJaMWxhWjNSOUc4cEhlQkhLTGx2TGxUVlNWN2VsdXVUZzAzdlF5RTcwazZtdDAzcDRWRnAwTTJOMmc3eVd6MlVwa0JlMDMzRzRENTlwcjFqVmNqdUhkdXRkTDlnVWV4djlTbzRrMGtlbGczQTVhV2c1Wlk5cTJMWFk1OFhNRWl1Z2NIZTBCSmpXSGVDXzNzdVI5MDBTdnJYM0wwclkwakRkYWxBbnNmYi1QWEM0NEdHVXBHUGx5WE1heURycE5lS3BkenUycXF4S0ozUEwyNi1JRE1z?oc=5",
    "date": "2026-12-24T06:58:36.000Z",
@@ -1617,6 +1644,24 @@
    "source": "Blog du Modérateur (réseaux sociaux)",
    "categorie": "actu",
    "editeur": ""
+  },
+  {
+   "titre": "Creator Revenue Splits: YouTube 55%, Substack 87% - Everything-PR",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFczNmIyelBOeXh0QUhFa3VzemZzN19taGVBTElkakpFZkRtcjY2Q2RXc0hVMWlNa2psUzJLT2E0ajR3V3VaeEpQanVIa0t2Y016aUVRbHJBaVB4V3ZnOGdnTzRNYjVwaURwaGRjbkNZbUZWbnI0TksxLU1WQVBiRzRubXROXzZnMUhteWI5WDNHM2FZYjhrVlNKU3pWZm1SMVBoZTlSdWpydzNFalE?oc=5",
+   "date": "2026-12-24T04:35:42.000Z",
+   "resume": "Creator Revenue Splits: YouTube 55%, Substack 87% Everything-PR",
+   "source": "Google Actualités · Twitch creators (international)",
+   "categorie": "createurs",
+   "editeur": "Everything-PR"
+  },
+  {
+   "titre": "Game Streaming Statistics: 31.7 Billion Hours in One Quarter and a GTA VI Launch Like No Other - SQ Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ub1h5VXUyb0JpRVRnWkdWdlBTTC1hUjBrVWxNYXZLX01NR1FpZUttal8tWGhNVzdkX2lQZTlvUDlUeHRSMmluUDc1d0RNU0I1Zjl0M0RocS1lbVB3MXhXWg?oc=5",
+   "date": "2026-12-24T01:37:26.000Z",
+   "resume": "Game Streaming Statistics: 31.7 Billion Hours in One Quarter and a GTA VI Launch Like No Other SQ Magazine",
+   "source": "Google Actualités · Twitch creators (international)",
+   "categorie": "createurs",
+   "editeur": "SQ Magazine"
   },
   {
    "titre": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
@@ -1781,6 +1826,15 @@
    "editeur": "Rap2France"
   },
   {
+   "titre": "Fiche entraineur de PINOCHET PONCE F. E. - Turfomania",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDN1aGdCSzJtTFpBSlRkMXIzYkVLQW1uenZNVmhmbVZ5RjE0cjNwLWl0RFg2a1ZHRTliaE9pSDg1Mi1fQkVoZWkzb0ZqZDE5SGJFWDU3YUVHTy1pdVZ1UFFTUUloN0xHNVJLeFJ1QzhUbEpyamFfXzhKNHJYdEJEUzhKbU1KNGF0amVuQjB5TmJLRnZNLXhEWDRMZHJKV1U4NVExMURmUjREUGU5SXVtZVBiWGM3cWs?oc=5",
+   "date": "2026-12-23T21:25:00.000Z",
+   "resume": "Fiche entraineur de PINOCHET PONCE F. E. Turfomania",
+   "source": "Google Actualités · Inoxtag, Ponce, Locklear, Zerator",
+   "categorie": "createurs",
+   "editeur": "Turfomania"
+  },
+  {
    "titre": "The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift value",
    "lien": "https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/",
    "date": "2026-12-23T21:24:26.000Z",
@@ -1824,15 +1878,6 @@
    "source": "Google Actualités · Squeezie, Gotaga, Kameto, Michou",
    "categorie": "createurs",
    "editeur": "Ouest-France"
-  },
-  {
-   "titre": "TheBurntPeanut, Jynxzi, and Asmongold lead Streams Charts' most-watched streamer list for 2026 - Sportskeeda",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNel9PS2xLa25ESXE2YjVmeWxmZ3M3clhPSGJtQmtfLUZvWkNJRmlzbDVTa2ZmN0drRl93RU9PaFA1MG9SenBoZ1BHbjNpbFB6MXByZHRlUU1WVXFFSWljMnJqdVRjOVp1Y2t5QW4waTRxTWhub0JlU2J6V0xBU1VzbkZ1N2E1dVlUU2JSRUdsa1U2RlBkZTZFU3NIT2lkWjJYTzZlbzJ3ZTBYNHVNTTFLc09IZEM5QTg0eF9Oa1ZjQW95V29VVFo1emR3?oc=5",
-   "date": "2026-12-23T14:14:00.000Z",
-   "resume": "TheBurntPeanut, Jynxzi, and Asmongold lead Streams Charts' most-watched streamer list for 2026 Sportskeeda",
-   "source": "Google Actualités · Twitch creators (international)",
-   "categorie": "createurs",
-   "editeur": "Sportskeeda"
   },
   {
    "titre": "Final Fantasy VII Revelation : le guidage de MAI réglable - HardwareCooking",
@@ -1889,24 +1934,6 @@
    "editeur": "Dexerto"
   },
   {
-   "titre": "Biggest Twitch records: Longest subathon, longest Twitch stream, most subs - Dexerto",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmRTclA5TXFMZVJQUE1CejdieTNZLXdrOXNZazQtNFcwSjVFQU5PZmU0UjY0cHYxVENzTHJTVzc5RURBVjVmTEhvVndzN1cxMFZWclpIbmlGaktsMnFUcndNY1VhRVpQQzlYbEx6NFo2Nm5BR01VRWFuZUd3RWpxdkJSdVVvVElfallNUUtqdWMwNTEzdHI3SklkSXdTSjR3Q0pOazd6Rl83bUxLZEtVWnF1YUtGbUVCVmc?oc=5",
-   "date": "2026-12-23T08:00:00.000Z",
-   "resume": "Biggest Twitch records: Longest subathon, longest Twitch stream, most subs Dexerto",
-   "source": "Google Actualités · Twitch creators (international)",
-   "categorie": "createurs",
-   "editeur": "Dexerto"
-  },
-  {
-   "titre": "xQc Net Worth - Celebrity Net Worth",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkMxUTBFc3Nwd1BCX1VXcGtaUHN2dnBGSmo2QTExcVVkLXdMUmVndUtQVkY4cGczVUl0ZFV1dmxMOHhqRzg1TW1ib01Zc2IxNWxlSjdFRFJGZ3dVdU5WamI1SXJQOVdIQVJQVURWaW9LaWs5SFFwdDc1bmhiU3lUeU5fOHE?oc=5",
-   "date": "2026-12-23T08:00:00.000Z",
-   "resume": "xQc Net Worth Celebrity Net Worth",
-   "source": "Google Actualités · Twitch creators (international)",
-   "categorie": "createurs",
-   "editeur": "Celebrity Net Worth"
-  },
-  {
    "titre": "Au château de Poncé, la Renaissance dans la vallée du Loir - Point de Vue",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkZPRm1ud0FwSGRxc3NGTDJpVW9jMjNCcnFObUwtQzVrWjVmWFZyVUlDb0ZrOS1KQWdZY0JrZzAzMlI1LUhMcVFWQUp6WXFqSjRUQXozZ21ZTnlhTF9UUlRZYTkwMXI0MDdsQzFKNWczNGRmc0ZfMkJmNDdiRldGY09MSHdCQ2lrVmduLWhLQTdtb0JXOS11TWM2U2h6dERLeHg2MQ?oc=5",
    "date": "2026-12-23T08:00:00.000Z",
@@ -1923,6 +1950,15 @@
    "source": "Blog du Modérateur (réseaux sociaux)",
    "categorie": "actu",
    "editeur": ""
+  },
+  {
+   "titre": "5 Etoiles - Télépro",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wNjdWTzVKUmZVTEs0UV9KR0FPLVpSOXlzdmpyeEwwVmFGdHdIMTR2eVN0S3N3WUt2UGYwM3JVZDJ2WklxU3JlYzdpUkVvemN6dUR2MHJaX2RoVVFueTljelpnbFZQQQ?oc=5",
+   "date": "2026-12-23T05:32:02.000Z",
+   "resume": "5 Etoiles Télépro",
+   "source": "Google Actualités · créateurs suivis : Etoiles, Ultia, MisterMV, Aminematue",
+   "categorie": "decouverte",
+   "editeur": "Télépro"
   },
   {
    "titre": "Twitch visé par un contrôle allemand sur le respect du DSA - KarloBag.eu",
@@ -2033,15 +2069,6 @@
    "editeur": "Dexerto.fr"
   },
   {
-   "titre": "Twitch streamer Lacy tests OpenAI's Skydive, says AI could replace his $4,000-a-month livestream team - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTWJjOF9XYjhuUHlHU1c3cnpGR09PbW5SMEpwM2xUTVg1X2hyV21pTWhLWS1qWmJIT0gzeGhPc3FqTjRJQ2NsbnJVQTdXM3pILUdORnhsMnRDR2s0SzFBV0lZdERiYXNPX2Z3UXZ5endtalVXTWRPOEw5elZOemVSR3lGTEdtT1hQZFQtVWI2MF9ObnpibjZ1d2UtQzdIQzEtcEg3ajBTc250eDhwRmZ5clduM1NpMWRPaW1KNGxHVEd2YXRDSFdvMGFxWG4zZlVwS2k3RW5fSEllQ0hDQTVWTnYwZk9IMVhVYVUzbHJRbjdvOVRfM29uODdEZHlBSzRNY0dPa29CS0FxQdIBjwJBVV95cUxPSndEWmRJSGR4eGZCc2FhT2NvT3BqbXBQc1A2TmJXTkU3bFAxTHBsdURtU1RzYklBT1RVUmNsSGREWW8xVEVfajJrdm11bkdaVE8xbWVKUS13X1l2Ujh3b0RJS29SYlBaODg1d1ZoeDdKLUdhQktlTGtvY0ZkVFRsNFk2ZHJkUFRQQmVLSElnNzlkdTR",
-   "date": "2026-12-22T19:45:00.000Z",
-   "resume": "Twitch streamer Lacy tests OpenAI's Skydive, says AI could replace his $4,000-a-month livestream team The Times of India",
-   "source": "Google Actualités · Twitch creators (international)",
-   "categorie": "createurs",
-   "editeur": "The Times of India"
-  },
-  {
    "titre": "Mealy, l'enseigne fast-food du youtubeur Michou, débarque à Rouen : voici où et quand - Actu.fr",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcVpDOEpTUHZrdTdUVmstNmhmVGZzZlpOcGdTdUJEeG9XX2V2OFRDZFJvUGhHR1IzdEpRTWx4MmpIWUF6cENyMHVvc0sxM3Y1ZjZMaWxLZHJsSkt0TFZZLXppMmJZUlZaV0FaOFRWOU45MC0wWXlPLUpZVlNOUDYyNTdxMWxma0V6aDVyZXdsREx2Ym9YZmlDTGVTWUhaU0l2TlFhX29iaUlRVldiemw4eHhYZk14T1A5SHlTNkgxNXMwYmJncUE1RU1wRG50QQ?oc=5",
    "date": "2026-12-22T19:20:02.000Z",
@@ -2060,6 +2087,15 @@
    "editeur": "Dosya Haber"
   },
   {
+   "titre": "Moins de trois semaines après « INTENSE », Laylow réserve une nouvelle surprise à ses fans… et il ne faudra pas attendre longtemps - Rap2France",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZGRpR2ZFcGF3NlVoaXU4alY3Z0ZyZGpuOFl0VWxpWFdodnlSSUJUUHRNY3RTTVE5UzBNa1cxbk8xVWRXZklWaHJvaWotWTY5X2lqdW9mbEtXODc1VEFZR01GTTRYc1RCczNnMkx5c2FTNDR0dzlzWmlVZHZ5MEU2cWpXWDdVcnAwQVhadFJHdmY5VXVaYWZlSXFYWTdlRV9RX2t5OEJENURwWnhrblNMVG1FaGNOZzczSmR6SkNNalRwZmFGMVp2dFVaUVNYVGZvOTA3N3hCYWlzMjFtQUpZeG01Z3RCQ1lBSjNUYQ?oc=5",
+   "date": "2026-12-22T18:36:44.000Z",
+   "resume": "Moins de trois semaines après « INTENSE », Laylow réserve une nouvelle surprise à ses fans… et il ne faudra pas attendre longtemps Rap2France",
+   "source": "Google Actualités · marques et streamers (opérations, partenariats, soirées)",
+   "categorie": "evenements",
+   "editeur": "Rap2France"
+  },
+  {
    "titre": "“Misinfo-Wrapped” reveals the misleading and deceptive YouTube videos you watched this year",
    "lien": "https://www.tubefilter.com/2026/12/22/misinfo-wrapped-youtube-misinformation-recap-mit-media-lab/",
    "date": "2026-12-22T17:59:31.000Z",
@@ -2076,6 +2112,15 @@
    "source": "Blog du Modérateur (réseaux sociaux)",
    "categorie": "actu",
    "editeur": ""
+  },
+  {
+   "titre": "La fin expliquée de la Team Croûton - Les Gens d'Internet",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iOHBNSDdObzFMc2FLdDFxVUdCdzJBeEVINXpGbFJlNDFjcG0telQ4WUJLZjh0RmtQelpsWVpJOEstenRVOVRSOURuYTJEanlXMUdzenVfOHdOdlRGZ2Y5a2VPWnhaN2dOWE9YSU14Uzg2Y2gxVC1jVmVvYjbSAYIBQVVfeXFMTXBUX2R2RlpsNW9KS1EyXy1QTWFlSEF5ZThHWVRTX1FPQUpWVGhpR2Y3SlYtVFNkdk90cnl5WDl2OVBMNjZ6UUNVV1V5UzNiSXVPR2p5cW1UbC1la2RoZnZhZmNVQkJxX2U0ZmE0MUxETUtVLXBEcFhpZ1Y0R3lXUFB1QQ?oc=5",
+   "date": "2026-12-22T14:03:45.000Z",
+   "resume": "La fin expliquée de la Team Croûton Les Gens d'Internet",
+   "source": "Google Actualités · Squeezie, Gotaga, Kameto, Michou",
+   "categorie": "createurs",
+   "editeur": "Les Gens d'Internet"
   },
   {
    "titre": "Minecraft Snowball Showdown : comment gagner les nouvelles capes pendant les vacances - Kingofgeek",
@@ -2240,15 +2285,6 @@
    "editeur": ""
   },
   {
-   "titre": "FC Pro 27 Open : la suite du Groupe B en direct - E.SPORT.FR",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT1pLdjhiN1JSUF9Qd0daZ2VwcGkwWlZwb0lrOFA2WVg0UXN1cjVjLUh1RFpaV2NNRXVVYU1jSTV6YWNiUWYxMmphc3pjWFBVSVhRc0NTSkJFUS0weGNtclJZSzd5ZDlybEdOa0FHSjgzQmtsRlR6UTlsVUdBcEVJUGstS3lyMk11?oc=5",
-   "date": "2026-12-21T18:00:00.000Z",
-   "resume": "FC Pro 27 Open : la suite du Groupe B en direct E.SPORT.FR",
-   "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
-   "categorie": "evenements",
-   "editeur": "E.SPORT.FR"
-  },
-  {
    "titre": "À bientôt 86 ans, Plácido Domingo reprend les commandes d’un Opéra - Forum Opéra",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnI2QlVSd0VsLUFfX3p1a1J5SXZVUHU5WkpyUVhTNGJDVlBscjVNcGgta1VKS1RNbTY5ZUllOWZPaUdsYlQ5TG1KX2FyLWYwQ0FtRDJJdlpWTXFEajkzRWIxazl2ZVlSU3FmdEU2ZWhocUFRUF9MRUlZUzdtWFZKazZIOFZEWXFBOVlSNTZ1NHpmaEFpU3BRTk5kc0hEUzQ?oc=5",
    "date": "2026-12-21T16:34:11.000Z",
@@ -2402,15 +2438,6 @@
    "editeur": "Ayther"
   },
   {
-   "titre": "Premières traces : Où a été filmé le documentaire d’Inoxtag ? - Ayther",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4NVd1VFlPR1R6blNmajh1TzhCbmxPb2pKblBCQ05CZ1dVbzV2MVdXMHQxSExIZ0pQYVZBUXduejl2NjhOdGJTNmJCd1p3Q1V2c1Bhamh0MVVUZVZteW40WGdYeGxVc296S1E?oc=5",
-   "date": "2026-12-19T10:41:58.000Z",
-   "resume": "Premières traces : Où a été filmé le documentaire d’Inoxtag ? Ayther",
-   "source": "Google Actualités · Inoxtag, Ponce, Locklear, Zerator",
-   "categorie": "createurs",
-   "editeur": "Ayther"
-  },
-  {
    "titre": "« J’ai eu des problèmes quand j’en montrais trop, ça m’a calmé » : Inoxtag face à son nouveau défi - Paris Match",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOejNoRVltZWNzMzlVaXpDV2Q5U2RXbzNsZVBjNno2WGxoMVpmd05NQVZpMDZ6WVVYUmstTE1zSlpCUVFzZG9tZ0RmZ2xZOFM2WDNyME1JYWhoZHowQTkyRnNTVzJVd1NJVVYwb1RxWmhOcUNWdGlZS2M4QVVRQXVMU0hwM1QwWlg1dl95TDQzaXM3WGdKdHlIdVA3Sy1NUnV5aXlfSmpxcUJmMTM4QkFhN1hSN3VCODc3cVoyYmZLNXRUSEQ5SlVnM3RUblk?oc=5",
    "date": "2026-12-19T09:07:50.000Z",
@@ -2438,13 +2465,13 @@
    "editeur": "Télé-Loisirs"
   },
   {
-   "titre": "Aperçu Unión Santo Domingo vs Cultural Volante, Perú - Ligue 3 Journée 6 - BeSoccer Livescore",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2ptWi00S0tXN3ZBNml0VktKUDlwTlpSZGZ0MnRlYkFvUkIwdGkyMS1hcXYyb3FaRDZyNlIzTmZqT1lfc3I3aVBFMmFzY1MxZEFZc3NNNXZKaTRkOGZVXzRQVk9LX25NVGZ1ODctS1BkSUJFTUJZX2IyOU5MV2xsb1B2b3U1MUNzWUt5bVgxYlJaTTQ?oc=5",
-   "date": "2026-12-19T04:18:47.000Z",
-   "resume": "Aperçu Unión Santo Domingo vs Cultural Volante, Perú - Ligue 3 Journée 6 BeSoccer Livescore",
-   "source": "Google Actualités · Domingo, Maghla, Doigby, Jiraya",
+   "titre": "Audiences TV Prime (vendredi 18 décembre 2026) : Stars à domicile sur TF1 devancé par Astrid et Raphaëlle, déception pour Inoxtag sur M6 - Toutelatele",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbkYxMHZQdy1jbXpXQVlGRk41Z3hXektyUVlySGZYSUpMZHZJTlFpbWY0NmN2VnpsdTdZZHVfblpvWDJOQU90TlVMalg5WGJ6ckwydEd3b1VQeXNWbzg2dWRqUWlEYVVjeXRZRW1MbDNrbmg1NnduSlV2N3ZUWmVqNGRqaW1hbjlzNGUyQU4xUldtM2tVdEZRbXcxV0FmOGxibXJwR2dlaVo3bGU5eEt1eWQ3blF3cjZtbWtaZlB0ZVU1c3Jrc1pQVS15Z3doUW1WV0k3WUxIUWVTNjJTanRnc2NsMkpFVzJtSVJXZ01JMnJUWXhENHAtdjB5WUpacFZ0MVpLSw?oc=5",
+   "date": "2026-12-19T08:11:40.000Z",
+   "resume": "Audiences TV Prime (vendredi 18 décembre 2026) : Stars à domicile sur TF1 devancé par Astrid et Raphaëlle, déception pour Inoxtag sur M6 Toutelatele",
+   "source": "Google Actualités · Inoxtag, Ponce, Locklear, Zerator",
    "categorie": "createurs",
-   "editeur": "BeSoccer Livescore"
+   "editeur": "Toutelatele"
   },
   {
    "titre": "The Rock réagit au combat entre Squeezie et Amine à Finalslam - Catch-Newz",
@@ -2469,7 +2496,7 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0lsRF91X3hoWnpwMFlhRWRPd0c4eWFpalJSWW04UjNWZXZ5MVVoS3hGTlhFaWVrNUx2LUR5MlJVeGs4MWJSMGJicS1idDlkSGFOT0RxcERhZ3RmUkRaTUVKTjRrMlJVc1BZV2hQY1JiNmpmOHVUZVZUX0dNY0VKVDdVZ2E2a0RKeHlfWFh4ejlBQnBnWVI5WEtn0gGfAUFVX3lxTFBSc0IxOVgzTHRGeklFclpsaWU1M183c0hpNWlGUnQ4TUZ6T3BvWDFORng5bjlFcGVOeFhJektvcFpTTnVFbUVqd3F2a0VHSGVvc3kyaHZvQTVjQlpEV0NPcnlWaXU3SVozT3lOeFlGYTh0S183OUsxdmhtUTZtQUFwUC10eGRsN2gtSndmZzB3YUQwRzF2aHNUYmhVbE5HNA?oc=5",
    "date": "2026-12-18T14:17:57.000Z",
    "resume": "Michou démarre un marathon non stop sur Twitch sur GTA VI Les Gens d'Internet",
-   "source": "Google Actualités · Squeezie, Gotaga, Kameto, Michou",
+   "source": "Google Actualités · créateurs de contenu Twitch",
    "categorie": "createurs",
    "editeur": "Les Gens d'Internet"
   },
@@ -2510,6 +2537,15 @@
    "editeur": ""
   },
   {
+   "titre": "Les Game Awards établissent un nouveau record d'audience avec 205 millions de visionnages - ActuGaming",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkN4VnVUY3JvT3lpbV9wVWRxZmRsaGRDcFRQQ3NFbmo4N1V3RTFBRTBkOEdPeTZGZUpXRGgwb1NRUzh1MVZpWDJhUklKVEF1MVhad19vWF9QTTQyMGlQZG54MXNpNUJWRmFYV0xJMmdTUE1uNFFQenJiMnEtMnlOZDhkTUhmclRCaHZFamp0UWFreEpySEVDOVZXZHM4eWdCTkk2R3E5TTEwZlpGenFBcmczcVdaanloYTNFa0h3cTk?oc=5",
+   "date": "2026-12-18T08:00:40.000Z",
+   "resume": "Les Game Awards établissent un nouveau record d'audience avec 205 millions de visionnages ActuGaming",
+   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
+   "categorie": "evenements",
+   "editeur": "ActuGaming"
+  },
+  {
    "titre": "Le jeu vidéo \"007 First Light\" avec James Bond aura une suite - France 24",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNemdESzNEdjZhSVhJaWIxVFpLeTFYSXM4YXJNVWZidV95SVM1Q2ItODctWE9jNkx5ek9CSnpDRHdCVUtrLVNrUlpFdklJQkEyQWlXQTYwREVHTHMxVVZTVkRMYWlCMFdJNXBTV0p5LWJzaS1GcXpPX3d0V21RQ21kaVNNOVE2MDRpb1hrMmdmQlZDb04ybmlGUHBqYnpFa3hMNUk4cDNJWXh6SGNUcmdBdUp4anFFRm42?oc=5",
    "date": "2026-12-18T08:00:00.000Z",
@@ -2528,10 +2564,10 @@
    "editeur": ""
   },
   {
-   "titre": "Game Awards 2026 : le record d'audience vraiment expliqué - SpiritGamer",
+   "titre": "Game Awards 2026 : le chiffre officiel des 205 millions - SpiritGamer",
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KZll5dFd6MmlENzhLWUt2VE9Yak1fQ2FFb1k2eXZMZkxPMldYZ3otaFNPQ0d5ZmczbVlLUHRQMFZnM1pNTFlhS3V6R1hqNzFJai1tZlFXYWVTS1AtaUNUT1V6UXE2Qm54MGhCdWJpUQ?oc=5",
    "date": "2026-12-17T23:09:00.000Z",
-   "resume": "Game Awards 2026 : le record d'audience vraiment expliqué SpiritGamer",
+   "resume": "Game Awards 2026 : le chiffre officiel des 205 millions SpiritGamer",
    "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
    "categorie": "evenements",
    "editeur": "SpiritGamer"
@@ -2544,15 +2580,6 @@
    "source": "Google Actualités · streamers et YouTubeurs",
    "categorie": "createurs",
    "editeur": "TL7"
-  },
-  {
-   "titre": "Classement Cumbaya : 4e place (Serie B) - Footboom",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hbGJtUWMtYzIybE9abkh4djA5ZTRtaUtsOUJxWFllUW1RNzZvOVQtUGdNSWx3emk2bVBWbG1fX2d6Y0FNOTVNNUI3d3pCTFJLQnp5UHk5TUxBcnlrMkZKNzY0MEM3Q3NDM1dNSA?oc=5",
-   "date": "2026-12-17T15:23:33.000Z",
-   "resume": "Classement Cumbaya : 4e place (Serie B) Footboom",
-   "source": "Google Actualités · Domingo, Maghla, Doigby, Jiraya",
-   "categorie": "createurs",
-   "editeur": "Footboom"
   },
   {
    "titre": "Canva Dream Lab génère désormais des vidéos et de l’audio avec plus de 15 modèles d’IA",
@@ -2589,15 +2616,6 @@
    "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
    "categorie": "evenements",
    "editeur": "JeuxVideo.com"
-  },
-  {
-   "titre": "Game Awards 2026 : encore une édition record avec plus de 205 millions de vues - Instant Gaming News",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmlCNUpBa25haUlfeVRqc0l2ZExHUW9LLWV3SGFnR0F1R19oazJBWC1LaDdvbDlPbmFYMFE0NUZRaU1Ib2pMNnV3YWpReEFDSmEtZGxFLWF1UmRSc1FRZTBnYnhsNHk2MmU3bHVGV0s4M0tzdkpyamF2WThEVU9OQ1N2ZTNGbnpyeDFaQTB6MkhrTmxpUmNNNE1xZW8xRlF4RnVXNnBxaXppM3dWX05pVXRNQ2toTDJkTElwVlhsQ2hIeHM0?oc=5",
-   "date": "2026-12-17T08:24:00.000Z",
-   "resume": "Game Awards 2026 : encore une édition record avec plus de 205 millions de vues Instant Gaming News",
-   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
-   "categorie": "evenements",
-   "editeur": "Instant Gaming News"
   },
   {
    "titre": "Sans toucher au code de GTA 6, ce streamer branche son chat Twitch sur le téléphone de Jason sur PS5 - pro-gamer.fr",
@@ -2645,15 +2663,6 @@
    "editeur": "Le Figaro"
   },
   {
-   "titre": "Monster Hunter Wilds Ascendance : bêta ouverte et Boost Bracer dévoilés aux Game Awards 2026, notre preview - Sortir à Paris",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaXJWM3dqNDZzTWZkbkhCWnVDTk1FOGdrMXpVRzIxd1FBMHA4cFlGNUg1YklReFZxaHpKcC1sYUh0cEJyTlpsVU5fWVU0dG5lR1JwNjFCdGN0SF9aNVBRZVNIWWNKLWV4cTFJWDdDejFUdUFia3M1N2cxSHBtd09jVzVGeWJPU1Z0b3ExcHlYY3ZvRV9WUlg5YnFtdFNIZ3RUS1J6dHhBN3pqZUtUMjVFam9mTjVLbEJaM3MxUE9JeFkzeWZMNUpnTng3U0F3M0xsX0pVMVFBcHJzY2E1U0MwUld0aG9IWXVTcjZOaEotR2NJRHk1LVBv?oc=5",
-   "date": "2026-12-17T08:00:00.000Z",
-   "resume": "Monster Hunter Wilds Ascendance : bêta ouverte et Boost Bracer dévoilés aux Game Awards 2026, notre preview Sortir à Paris",
-   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
-   "categorie": "evenements",
-   "editeur": "Sortir à Paris"
-  },
-  {
    "titre": "«The Game Awards 2026»: retour sur les annonces - OutNow",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjZ4N3BERU9TZVRzZl83dFBaV3V5WlJOd3c4NHVGX01tM2FBZmVJOFJHZmRiRnNNX3FZSlU1dGdsdmd3dEI4MmV2dEJmbTJsdmhsRUppN0dJSks1RWVHZnAweFhoRzlKR1g3U0FqQWFta1VHRDhVeVAtbk42ckR5eGR4b3JmNUlTalk0dlQwT3E?oc=5",
    "date": "2026-12-17T08:00:00.000Z",
@@ -2661,6 +2670,15 @@
    "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
    "categorie": "evenements",
    "editeur": "OutNow"
+  },
+  {
+   "titre": "Monster Hunter Wilds Ascendance : bêta ouverte et Boost Bracer dévoilés aux Game Awards 2026, notre preview - Sortir à Paris",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaXJWM3dqNDZzTWZkbkhCWnVDTk1FOGdrMXpVRzIxd1FBMHA4cFlGNUg1YklReFZxaHpKcC1sYUh0cEJyTlpsVU5fWVU0dG5lR1JwNjFCdGN0SF9aNVBRZVNIWWNKLWV4cTFJWDdDejFUdUFia3M1N2cxSHBtd09jVzVGeWJPU1Z0b3ExcHlYY3ZvRV9WUlg5YnFtdFNIZ3RUS1J6dHhBN3pqZUtUMjVFam9mTjVLbEJaM3MxUE9JeFkzeWZMNUpnTng3U0F3M0xsX0pVMVFBcHJzY2E1U0MwUld0aG9IWXVTcjZOaEotR2NJRHk1LVBv?oc=5",
+   "date": "2026-12-17T08:00:00.000Z",
+   "resume": "Monster Hunter Wilds Ascendance : bêta ouverte et Boost Bracer dévoilés aux Game Awards 2026, notre preview Sortir à Paris",
+   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
+   "categorie": "evenements",
+   "editeur": "Sortir à Paris"
   },
   {
    "titre": "Sony teste ses PS5 à la fumée de cigarette, toujours avec la même marque - Dexerto.fr",
@@ -2834,15 +2852,6 @@
    "editeur": "DAZN"
   },
   {
-   "titre": "Hikaru Nakamura révèle comment l'équipe esport de Magnus Carlsen l'a « ghosté » - DAZN",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMWFJbW1ZMnVNQ2FNeDcwTm82aFRxNEhSbUR0dk9VX1RyWVpTTEc2MHd5SllpUURwaWtxNVhSaHZZSVYtLU4wN3JqeW8telZxNFNaSmlMc3QtM0UyOW90RjRXN0pqd0kxY0lyOVM0c0d4UzE3cUU4YXBoVG52V3Z2Q0xvNWFVMUhkSHgzeXlzOURuQ1NqNGdUaWhKQ1F1cW9QSS1FLWZHN3Jna3VhNWtLRmRMdTlkRFQyUEtaZk1YSjZqVk0?oc=5",
-   "date": "2026-12-15T10:10:13.000Z",
-   "resume": "Hikaru Nakamura révèle comment l'équipe esport de Magnus Carlsen l'a « ghosté » DAZN",
-   "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
-   "categorie": "evenements",
-   "editeur": "DAZN"
-  },
-  {
    "titre": "Publicité sur Twitch : et si on comptait enfin ce qui est vraiment regardé ? - J'ai un pote dans la com",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzhnalg4MmpVRW9BLVIzZHFmNDg5OHh4SkRqaGFKbXNoQWdRMGp4MDQ4cm5hUjJXcng4VDZYRmw5cEQzNE9DZ2JnTG5DUXJmUnpPTEZMWDdDNDdVVExuUXVZMzVEcXlXOHUxSXd1bjFfT3NRU0tUbUE1NENBT1FOb0Jmc0NENmhO?oc=5",
    "date": "2026-12-15T08:00:00.000Z",
@@ -2942,15 +2951,6 @@
    "editeur": "LCP-Assemblée nationale"
   },
   {
-   "titre": "Forza Horizon 6 dévoile son extension au Game Awards - SuccesOne",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pYU15VC11c1dEZ1hBelBRYVFMX3ZiV0lHUUp0aEFkNXNmbDFpT1hTRUdOcXlxME1iYS1TNXdpQ2NMTGNRREd6UTdwaGUtbUplWkJmVVRhYlNpNEJLcWtfaXdDRjJQZ3YyN3VJNXkzX2owQlFoRzRybWpPbw?oc=5",
-   "date": "2026-12-13T08:00:00.000Z",
-   "resume": "Forza Horizon 6 dévoile son extension au Game Awards SuccesOne",
-   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
-   "categorie": "evenements",
-   "editeur": "SuccesOne"
-  },
-  {
    "titre": "Team Vitality: des serveurs de Counter-Strike au sacre des Game Awards, retour sur une année 2026 hors norme - GeeksLands",
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLTVweEpkc3MtS2gxYkFXbnNFc0ZFSHdobG5oSlpOd2thbGZwUDZXMDFQazI2dlh2b3V0Vzc4M0VDYi13Vmgwend0dVk2bzRyNllRa3Z4VGY1emVwalpCeGJsRVRLWDdBc3B0ZkZLTHhKVTEyc3FKYTc5SGM1UU5mbVM2RkZ5OU5tMTBzMUVOUVRhcXBseEFJTGc2V0dhSGhpM1AwZ0ZpZ0JmY3c3RHl0SkpfaUc1TkxCdnFsNFA0bXY?oc=5",
    "date": "2026-12-13T08:00:00.000Z",
@@ -3003,15 +3003,6 @@
    "source": "Google Actualités · créateurs suivis : Etoiles, Ultia, MisterMV, Aminematue",
    "categorie": "decouverte",
    "editeur": "CANAL+"
-  },
-  {
-   "titre": "PlayStation en 2027 : le calendrier des jeux après les Game Awards - w3sh.com",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxVzY1NFd0YmxKdDBvOW1TN0x1TXQ4Y1RMdzJONFBfdHNEeXgzR0E5ajBxSkpFMzNyTkNoT1VvVHdUVV9lbHpPMFVtTXVsMDU5bkZMNzRDRlVpYTlFYWtoUHZaWm53SURDVlplQmZKQ0gwNy1uRk9zUEpB?oc=5",
-   "date": "2026-12-12T08:52:43.000Z",
-   "resume": "PlayStation en 2027 : le calendrier des jeux après les Game Awards w3sh.com",
-   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
-   "categorie": "evenements",
-   "editeur": "w3sh.com"
   },
   {
    "titre": "Marvel Rivals : Novi, critiquée, explique sa maladie rare - games.gg",
@@ -3077,6 +3068,15 @@
    "editeur": "JeuxOnLine"
   },
   {
+   "titre": "Le Zapping Gaming #30 : Game Awards 2026, BioShock, The Witcher 4 et toutes les infos à retenir - Instant Gaming News",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjh1M0gxQ1VTNURyeVhHNHJnSmdnY200RUQzdGdyUExQZ05rOXAySVlJdjlpU0l4dzlVM081V25iWGsxVHBLVUpMelZXY3M1YjRpREJzeVdEa2NzQ1ktRlY4MmZJNDFFbkNvVGEwVjlJX1V5SU8wc2V5X2ZPcGJvaFhoWVA1cHhOSmhZUU5QNG54T2Vqalk5ZFgzeTBIM0RXdFp1RzM0SGZJUHRjNVFrNXFJNDBfVXpzdk1jY1lJMkwxSHBmNlo0NUNpT3c3TVFhaTlRdFlYWQ?oc=5",
+   "date": "2026-12-12T08:00:00.000Z",
+   "resume": "Le Zapping Gaming #30 : Game Awards 2026, BioShock, The Witcher 4 et toutes les infos à retenir Instant Gaming News",
+   "source": "Google Actualités · salons jeu vidéo (Gamescom, Paris Games Week, Game Awards…)",
+   "categorie": "evenements",
+   "editeur": "Instant Gaming News"
+  },
+  {
    "titre": "L’emprise de Tencent se fait plus forte autour d’Ubisoft, l’éditeur d’«Assassin’s Creed» - Le Temps",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkJLUHVFc0Z2TGJ4VUlxUHRsT2g4T194eWs4dGJHZDF6OXRrc2JwUGdiei1vR1pvaV90Ykx4SDlQTkhXYXZxUXFjc3pZbjZMUHdqeW8tNElTUDBobHFCcnlFSkFBTGlWNTFjTkJ6TERSbkZNUzRYb2xsYmVRVUhLcHp6Q01VTDZ0QzZRdFpBdEkxM1BuX3h5enlCbFNqV1pzcHlkNzJwdVl3YmlFVFR4d2hBbFlCRUwweDVmWjhXejBwRzg?oc=5",
    "date": "2026-12-12T08:00:00.000Z",
@@ -3093,15 +3093,6 @@
    "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
    "categorie": "evenements",
    "editeur": "E.SPORT.FR"
-  },
-  {
-   "titre": "Baromètre des formats YouTube de la semaine : Squeezie passe les 10 millions, Djilsi signe son meilleur “Silence Plateau” - Ecran total",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHpDUDROUzVMb2puRlFkMUxrQU9hc2lLQXJuR2ZZaDRlQTVIMzFEVFd6ejdRaVlsUUFxcldJUjctdVNWb29xMm9lUmJINjdBOFpPNWh0QmRNcFdWSlBIMFlPUW5NaWVTaUlNRjU5c1JKTDBxWnZRODhQTUZva2JydnNYRTdNRFNzSU10WnV2Mm9BSXJCa3U3a3hfZXNheEg5OUVxdXRrWnN5aF9henl1ZXBDX005UWppNmFBMEY1NHlOLWFmV2pMVG41clFTa1hTY1NnUnhIdDhsZkduVEtDcThtU29rZw?oc=5",
-   "date": "2026-12-11T15:35:35.000Z",
-   "resume": "Baromètre des formats YouTube de la semaine : Squeezie passe les 10 millions, Djilsi signe son meilleur “Silence Plateau” Ecran total",
-   "source": "Google Actualités · Squeezie, Gotaga, Kameto, Michou",
-   "categorie": "createurs",
-   "editeur": "Ecran total"
   },
   {
    "titre": "🎥[News-Formation] Michou à la rencontre des Titis du PSG ! - Les Titis du PSG",
@@ -3140,6 +3131,15 @@
    "editeur": "ActualApp"
   },
   {
+   "titre": "Les Chocolats Plesh de Squeezie, AmineMaTue et Kameto « sont un moyen intéressant de diminuer la teneur en sucres mais pas une solution miracle », selon la professeure de nutrition Nathalie Delzenne…",
+   "lien": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQZnVfSnhQcHhOY2ItT1pGeGdTY3Y3WmNVR2tybkZxU0RFVm5zUTVxNlZzQzJXX1lJb1lfYUlNaU1TM1U3Qkpyd0YwSjlTM0txVEl2M2xMYnpBTm5qeldHeXlIUGxHcXVFTy1qUV9PN29Dd0FKcXU1Mk5OZmJuejZTWU5LOGg0ekc2MHRldkVobm9FQktiME8tRVZLemVJVVFDRGllMU94UnE3MXdTaXlCVTIxUHdYOU1EMzBaTmZYd2phRVZBTS1mVFBLMXV5NU9BejBXdVFlU2lWOVlFUTZMXzgzMkY2ZWRWcUh2WTR6NWJtR2N5QmJDam9MQmpfdU5nQ2pDRXp2RVZXbGNQM3hfVjlkZ1UwVE1mZGY4dGFZc0N1bkJxVlhpT3FKUWR5S21pY3RjTzU1bVNEaTNHbkJiMlppdWc4Z2ZwcFFWUGgzQWk2cUhOQmJ4OHo3MnFhdw?oc=5",
+   "date": "2026-12-11T08:00:00.000Z",
+   "resume": "Les Chocolats Plesh de Squeezie, AmineMaTue et Kameto « sont un moyen intéressant de diminuer la teneur en sucres mais pas une solution miracle », selon la professeure de nutrition Nathalie Delzenne Science et vie",
+   "source": "Google Actualités · Squeezie, Gotaga, Kameto, Michou",
+   "categorie": "createurs",
+   "editeur": "Science et vie"
+  },
+  {
    "titre": "Quiz. Miss France 2027 : qui, autour de vous, décrochera le meilleur score ? - L'Aisne nouvelle",
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcDB0aFZlZWhZRWc3Y1R0U29BQXozTmozeVBUR09WU1lfVGxTM3lxY3VZazBhVkhrQmFDelpRNE5XaGpvVEZnc1E4MkpxUVp2dWdhVmV1M2R3dmE4dU9SQmhFejZhOTdyQWlXWnMxd1BQaDhVdHk4WTV6SmNzbFE0cERNS3BGMTBaOVdHYUpGOTBfRENWMVhUSGxlREd4NTg5ZFl6cGhaaG5CSHhoMXNKWl9HVmxDaWZMa3RSeWdKbVUzR3Zo?oc=5",
    "date": "2026-12-11T08:00:00.000Z",
@@ -3149,13 +3149,13 @@
    "editeur": "L'Aisne nouvelle"
   },
   {
-   "titre": "Les Chocolats Plesh de Squeezie, AmineMaTue et Kameto « sont un moyen intéressant de diminuer la teneur en sucres mais pas une solution miracle », selon la professeure de nutrition Nathalie Delzenne…",
-   "lien": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQZnVfSnhQcHhOY2ItT1pGeGdTY3Y3WmNVR2tybkZxU0RFVm5zUTVxNlZzQzJXX1lJb1lfYUlNaU1TM1U3Qkpyd0YwSjlTM0txVEl2M2xMYnpBTm5qeldHeXlIUGxHcXVFTy1qUV9PN29Dd0FKcXU1Mk5OZmJuejZTWU5LOGg0ekc2MHRldkVobm9FQktiME8tRVZLemVJVVFDRGllMU94UnE3MXdTaXlCVTIxUHdYOU1EMzBaTmZYd2phRVZBTS1mVFBLMXV5NU9BejBXdVFlU2lWOVlFUTZMXzgzMkY2ZWRWcUh2WTR6NWJtR2N5QmJDam9MQmpfdU5nQ2pDRXp2RVZXbGNQM3hfVjlkZ1UwVE1mZGY4dGFZc0N1bkJxVlhpT3FKUWR5S21pY3RjTzU1bVNEaTNHbkJiMlppdWc4Z2ZwcFFWUGgzQWk2cUhOQmJ4OHo3MnFhdw?oc=5",
+   "titre": "Ubisoft bondit en Bourse après l’engagement de 448 millions d’euros de Tencent - business-times.fr",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkU2S1UtQmYwVDZ3cVI0enBIdUZ3bXJHVlJMajc0Sk1xbkR2MTkySXg5cndYZkhnMDZ1STZXaXNySWFYZjJyamRiRDNlQ0k3UXQ5aml5bV9FMHR6OHQxX0RZSDJvN0oyNUhaMVJqWG5ZakVKVEw1T29DTEJDQWJ4TDUycHJwYmgxajJjY0JR?oc=5",
    "date": "2026-12-11T08:00:00.000Z",
-   "resume": "Les Chocolats Plesh de Squeezie, AmineMaTue et Kameto « sont un moyen intéressant de diminuer la teneur en sucres mais pas une solution miracle », selon la professeure de nutrition Nathalie Delzenne Science et vie",
-   "source": "Google Actualités · créateurs suivis : Etoiles, Ultia, MisterMV, Aminematue",
-   "categorie": "decouverte",
-   "editeur": "Science et vie"
+   "resume": "Ubisoft bondit en Bourse après l’engagement de 448 millions d’euros de Tencent business-times.fr",
+   "source": "Google Actualités · événements e-sport (LAN, salons, tournois ouverts)",
+   "categorie": "evenements",
+   "editeur": "business-times.fr"
   },
   {
    "titre": "Psykokwak, Ramoloss, Tiplouf et Goinfrex rejoignent la collection de badges de chat Pokémon pour le Festival des Drops d’hiver - Twitch Blog",
@@ -3228,15 +3228,6 @@
    "source": "Google Actualités · règles, modération et sanctions Twitch",
    "categorie": "createurs",
    "editeur": "Le Média en 4-4-2"
-  },
-  {
-   "titre": "ON EST LES PIRES JOUEURS DE FOOT !! (Club Pro RP avec Hctuan, Raffale et Zafeel) - Dosya Haber",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVFkSTBsb3N4U0ZURHVWMHFsS0NUY3RHZURfdVZUZURCTi1vMlJ5eTR1VkRqZXBaNW9xazd4Vzk5R1djUzhhTnVFMnRfRl9Ocm91cEVLc0pwUGFwejJsZlBYQkNhc05HWWtrUFJoLU5BYVRHdHRVYk10MWpELVlDakpjTEd5UG9jS0xHTm02VEZxSEVncy1IN2hyaGlOSmtvLWtqc1BmejQ5LUtNWFByNWZjaw?oc=5",
-   "date": "2026-12-09T08:00:00.000Z",
-   "resume": "ON EST LES PIRES JOUEURS DE FOOT !! (Club Pro RP avec Hctuan, Raffale et Zafeel) Dosya Haber",
-   "source": "Google Actualités · créateurs suivis : Inespnj, PunisherEnLive, Mawkzy, Mastu",
-   "categorie": "decouverte",
-   "editeur": "Dosya Haber"
   },
   {
    "titre": "Lumineux et très bien équipé, ce vidéoprojecteur Xgimi noté 5/5 perd 60 € - Les Numériques",
@@ -3383,15 +3374,6 @@
    "editeur": "FashionNetwork France"
   },
   {
-   "titre": "Téléthon : 83,8 millions d'euros de promesses de dons pour la 40e édition - Europe 1",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMVhkajdFNUEzZWJQQmoxclJjTFEwM0NEaUZCWEtua0d1d0pmdFhyTFZGVUNjVHBncWtHTG03cW1Kbmo5YTVtTG5yZ05vNTZWeHBMVDNyMUc1ZFpXRXd1WGRIalBDb21nR283N3NreDBSejFOWVJ0M3FRbV9LMWRCdWFCUDQwcF9DWUUzc1ZOYlBHdlZVWVozUzctT0hxN1FmelNFZHVZZ3pwNXdp?oc=5",
-   "date": "2026-12-06T08:00:00.000Z",
-   "resume": "Téléthon : 83,8 millions d'euros de promesses de dons pour la 40e édition Europe 1",
-   "source": "Google Actualités · créateurs de contenu Twitch",
-   "categorie": "createurs",
-   "editeur": "Europe 1"
-  },
-  {
    "titre": "\"Project Zomboid\" : le vidéaste \"Sgauth\" prend ses quartiers sur la chaîne Twitch d’iXPé - RTBF",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDlFSVNZZlNxcEFnVzFoMGFrb3JrUEwwbUdiQW9RMUxaOFZfSHBEMUZzQnJ6d3hmODN3Z2FmVzdZaG5TMlhnYTFqQkFhMUpLVkJCRmM2dnc3MEJFMEdQamFybms5R1FSUjVaa1RRRW5HMHdSaEMtM1ZERmIzNFg4VnpEYUkyQ1BudE1vRTFlN28yYlp2TzZkN2FIdWRWaU4tRjBLNzR6ODVfVWtoVENLYkhzOV9UZ0ZlNG1j?oc=5",
    "date": "2026-12-06T08:00:00.000Z",
@@ -3408,15 +3390,6 @@
    "source": "Google Actualités · streamers et YouTubeurs",
    "categorie": "createurs",
    "editeur": "Ouest-France"
-  },
-  {
-   "titre": "Le nouveau patron de Twitch est un gamer professionnel, voici ce qui attend la plateforme - Journal du Geek",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjJnZHpUenpsdC1acmM5bGFfaGNBQkMtVjJSQURvNWtQZGZMVnlSdEJQc1Zwc3o2NmxCQVVBb0tGcVI1TWJLSVRhVElSZm0zcEdZZGk4RlRvcC1vc19GOFh3bkdpLVBMLVZuMlpjbU5FNnFVRDRYSFJDMk53eHRoSGsydm9PbWhhNXUxbTZWVjZVUzZFN21HaG0tNW5NSW5CT3htcXZpZ3FoczIydmVtaEdtQ1VHaG5id2ZTVS0wQVhXZVphbnJ6NjRn?oc=5",
-   "date": "2026-12-05T08:00:00.000Z",
-   "resume": "Le nouveau patron de Twitch est un gamer professionnel, voici ce qui attend la plateforme Journal du Geek",
-   "source": "Google Actualités · règles, modération et sanctions Twitch",
-   "categorie": "createurs",
-   "editeur": "Journal du Geek"
   },
   {
    "titre": "« Les streamers peuvent accomplir de grandes choses » : à Dinan, grâce à Twitch, il collecte 15 000 € de dons pour les enfants hospitalisés - Ouest-France",
@@ -3617,15 +3590,6 @@
    "editeur": "Les Gens d'Internet"
   },
   {
-   "titre": "Ciblage, interactivité... Amazon Ads dévoile ses nouveautés publicitaires sur Twitch et Prime Video en France - CB News",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZVBUN3psTnpLUFpxQjNBcnJHMURYcE1Id1FMZzdmeV9EV01rZXRwWHRuLVo2NXBFcUxxSzlWYklYRWk3VGpPaklRZE10dFdsckNRcW9TaVhibVYxbjYweVlYMmwxT1pQeV9lLXh6RXJUcDh4UXVEM2Q4VEhocU13akNDSFVPQjAxT0FLUTUzbTExakRIUEIxZk1tMDZJX2RxVHY1RkVjMkhzcVdDaFhxNDNNTmVmZU9uQkE?oc=5",
-   "date": "2026-12-02T08:00:00.000Z",
-   "resume": "Ciblage, interactivité... Amazon Ads dévoile ses nouveautés publicitaires sur Twitch et Prime Video en France CB News",
-   "source": "Google Actualités · Twitch France",
-   "categorie": "alerte",
-   "editeur": "CB News"
-  },
-  {
    "titre": "\"Je sais que pour beaucoup d'entre vous, cela sera une grande surprise\": Dan Clancy, patron de Twitch, géant du streaming, annonce sa démission, même s'il ne va \"pas disparaître du jour au lendemain\"…",
    "lien": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQc0NJTHdhYWZpcFN4dloxYl9ZOUtCUjlEdDBJVmNsS05zVmNwX1hzNGgtWWFDY2tael9UdFd0YTVfNjA3X2ZIcmtrOE9FUnV6RFFfbDZtOG9UbmJaN1VGNkI2QWx0SmRDLUhidTZBVlFPODZSTTZTUTFvRHRsaGk3LU02OHdrZVBXOV9aUU5KcUFfNlRYUVJvZUFzdkVYYVY1a05PM3pKbVNXeVdGSjFIeWprV1RNV0trN3M0c0lScXVmOGNzeTlyUmRBX2lSRmUwYktOWjVEaXdoZnVlTW5sVzJxZGF6OEx3Mjd0NnhTZ3hwSGY4SjBnLXBDaGwwNHZ5WFg3aXkzU1ROQU1CSHFsbkE0WUdPVmNnSWlWNkcwaE01ZkxvTUE5VjlmVjR1d19FU2VxRmJabURMOXhVekY5V0JZNkdSYlduRlYybGk0VXBhWVhsOFBXcms0T0tfWGpTMExISWtncDhfaWtnZnduMHkxalk?oc=5",
    "date": "2026-12-02T08:00:00.000Z",
@@ -3633,6 +3597,15 @@
    "source": "Google Actualités · Twitch France",
    "categorie": "alerte",
    "editeur": "BFM"
+  },
+  {
+   "titre": "Ciblage, interactivité... Amazon Ads dévoile ses nouveautés publicitaires sur Twitch et Prime Video en France - CB News",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZVBUN3psTnpLUFpxQjNBcnJHMURYcE1Id1FMZzdmeV9EV01rZXRwWHRuLVo2NXBFcUxxSzlWYklYRWk3VGpPaklRZE10dFdsckNRcW9TaVhibVYxbjYweVlYMmwxT1pQeV9lLXh6RXJUcDh4UXVEM2Q4VEhocU13akNDSFVPQjAxT0FLUTUzbTExakRIUEIxZk1tMDZJX2RxVHY1RkVjMkhzcVdDaFhxNDNNTmVmZU9uQkE?oc=5",
+   "date": "2026-12-02T08:00:00.000Z",
+   "resume": "Ciblage, interactivité... Amazon Ads dévoile ses nouveautés publicitaires sur Twitch et Prime Video en France CB News",
+   "source": "Google Actualités · Twitch France",
+   "categorie": "alerte",
+   "editeur": "CB News"
   },
   {
    "titre": "« Spotify Wrapped », un outil de domination de la plateforme suédoise sur l’industrie musicale - Le Soir",
@@ -3660,6 +3633,15 @@
    "source": "Google Actualités · streamers et streaming",
    "categorie": "alerte",
    "editeur": "Twitch Blog"
+  },
+  {
+   "titre": "Publicité alimentaire et streaming autour de GTA 6, protéger les enfants devient urgent - Atlantico",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1NYOUEybzM1RWkxRzR1X1djcldQSzlUNDJmTnUyWUhNX0U4cmw3TUVCQ2J3aFp0YTZWbmxaLW1jbHBUOFh4MkJCVlJueTdsZHNmRWhoQVZWX2hsUjNwUmxVT3JTWVpHZnlIUVBFdDlQb0tmV0M3a2hlUEdwWWFwVDg5bExnTWpycXM1cTJaQ1IyRXA3YnBvZHRLRVpOdlJ3RHFZUDFpT1h2bEhDeUZrRDZIOGUtbmRqcDlaNk1pMWZtX2dJcTMweg?oc=5",
+   "date": "2026-12-01T08:00:00.000Z",
+   "resume": "Publicité alimentaire et streaming autour de GTA 6, protéger les enfants devient urgent Atlantico",
+   "source": "Google Actualités · Twitch, YouTube et Kick",
+   "categorie": "createurs",
+   "editeur": "Atlantico"
   },
   {
    "titre": "Elle streame tout en conduisant et percute une voiture arrivant en face - 20 Minutes",
@@ -3723,15 +3705,6 @@
    "source": "Google Actualités · streamers et YouTubeurs",
    "categorie": "createurs",
    "editeur": "RTBF"
-  },
-  {
-   "titre": "D'Ancien Banquier à Streamer Twitch : le Cash Story d'Antho Bourse - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVjdmbFpPOWNNUzJtb1ZVeWktX0M0d1cxTW9pQVg3c1dzckJobmczZ2FNRDJqUVRqZkY3TnVRbFB5eU9laDM4Nk1FMUQ5NkJMcUpfUG92VmZmX1doeTg1ZlpQTUVQNmEzZmFZeEs3d0o0OHV5NWZ1cnF6TU5VWlZ2a1NCLUkzb3c1Y3NJejhiTEhrWXZVaGstWXdFUHRPMzZCUnViZ2ZFamwzTVFqRUhLaFgwNkp0bzVBcS1iZTZneXpoTF85MUcxaEZpNzdSSVE0LUc1VHA3Um1FOTB6QjZUNWRGMVBqaC1VNm5BRExucEVsczRGekNmRmdZak5wX0tXSUc4OFhB?oc=5",
-   "date": "2026-11-27T23:18:06.000Z",
-   "resume": "D'Ancien Banquier à Streamer Twitch : le Cash Story d'Antho Bourse Bourse Direct",
-   "source": "Google Actualités · streamers et streaming",
-   "categorie": "alerte",
-   "editeur": "Bourse Direct"
   }
  ]
 }
