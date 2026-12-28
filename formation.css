@@ -725,3 +725,6 @@ textarea[data-sug]{width:100%;min-height:140px;font:inherit}
 .u-mauve{--uc:#6b2fb3;--uf:#f1e8fb}.u-turquoise{--uc:#0b7a6e;--uf:#e3f4f1}.u-or{--uc:#9a5b00;--uf:#fdf0d5}.u-cerise{--uc:#b4144a;--uf:#fde6ee}.u-neutre{--uc:#4b4560;--uf:#eeedf3}
 .tag-univers{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;font-size:.875rem;font-weight:600;background:var(--uf);color:var(--uc)}
 html[data-theme="sombre"] .u-mauve{--uc:#c9a6f5;--uf:#2d2147}html[data-theme="sombre"] .u-turquoise{--uc:#6fd8c9;--uf:#143a35}html[data-theme="sombre"] .u-or{--uc:#f0c36a;--uf:#3d2e0e}html[data-theme="sombre"] .u-cerise{--uc:#f59ab8;--uf:#431a28}html[data-theme="sombre"] .u-neutre{--uc:#c8c3d8;--uf:#2a2738}
+
+/* v14 : univers Creative manager */
+.u-indigo{--uc:#2f4fb3;--uf:#e6ecfb}html[data-theme="sombre"] .u-indigo{--uc:#a9bdf5;--uf:#1c2747}

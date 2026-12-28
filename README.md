@@ -4,7 +4,7 @@ Module d'autoformation pour une community manager freelance spécialisée Twitch
 
 ## Contenu (version 3.0)
 
-- 6 parcours, 49 leçons + épreuve finale, 297 questions avec une explication pour chaque option, 4 niveaux de difficulté (1 facile → 4 expert) :
+- 7 parcours, 53 leçons + épreuve finale, 297 questions avec une explication pour chaque option, 4 niveaux de difficulté (1 facile → 4 expert) :
   - Apprendre le métier (T1 à T8)
   - S'entraîner sur des missions (M1 à M6)
   - Piloter mon business (B1 à B9, dont B7 « Clients à l'étranger : dollars et livres sterling », B8 « Devis et facture pas à pas », B9 « Budget pro et reporting client »)
@@ -20,7 +20,7 @@ Module d'autoformation pour une community manager freelance spécialisée Twitch
 - **Veille créateurs Twitch** : filtre « Créateurs Twitch » par défaut (6 alertes Google ciblées, Tubefilter, Passionfruit).
 - **Mes idées pour le logiciel** : message préparé par e-mail pour JT (objet « [Giky CM] … »), historique local.
 - Une épreuve finale de 10 questions. Validation : 80 % de bonnes réponses et aucune erreur critique.
-- Jeux : 12 scénarios à embranchements (3 décisions, médailles), quiz éclair de 5 questions au hasard, question du jour.
+- Jeux : 15 scénarios à embranchements (dont 3 manches d’entretien Creative manager) (3 décisions, médailles), quiz éclair de 5 questions au hasard, question du jour.
 - Pensé pour un cerveau TDAH : une question à la fois, points d'avancement, XP et niveaux (Viewer → Légende), série de jours, combos et célébration (désactivée si « réduire les animations »), check-in d'énergie, sprints minutés de 5 à 25 minutes avec rappel de pause, mode focus, texte aéré.
 - Thème mauve et blanc, mode sombre switchable (mémorisé, suit le système par défaut).
 - Boîte à outils en euros, dollars US et livres sterling, avec contre-valeurs visibles partout : convertisseur, cotisations, tarif → revenu, trésorerie, prospection, budget pro, reporting client (texte prêt à copier), devis et facture (aperçu imprimable, mentions selon la situation TVA du client).
@@ -45,7 +45,7 @@ Module d'autoformation pour une community manager freelance spécialisée Twitch
 | `pourcentages.js` | Module pur du calcul de pourcentages (8 modes, fiche) |
 | `contenu-calculs.js`, `contenu-expert.js`, `contenu-expert-2.js` | Parcours Calculs et Défis de pro |
 | `contenu-bonus.js` | Questions supplémentaires, leçons B7 à B9, questions de l'épreuve finale ajoutées |
-| `scenarios.js` | Les 12 scénarios |
+| `scenarios.js` | Les 15 scénarios |
 | `ressources.js` | Ressources et outils par catégorie |
 | `theme.js` | Applique le thème du système avant l’affichage (le choix enregistré est appliqué par `formation.js`) |
 | `gestion.js` | Recettes, plafonds, échéances, révision espacée, planning, contrat et CGV, facture électronique (fonctions pures) |

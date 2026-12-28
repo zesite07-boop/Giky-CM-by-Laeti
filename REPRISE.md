@@ -146,3 +146,9 @@ Kit média Twitch et grille de tarifs, certificat imprimable, planning exporté 
 - Limites : univers Calculs sans missions/scénarios ; scénarios classés par thème ; l'univers n'est pas dans l'URL.
 - SW cm-v18 + rechargement auto sur `controllerchange` (cache ancien vu chez JT).
 - Tests : Node ok ; e2e, e2e2–e2e11 ok via /home/claude/e2e/runner.py.
+
+## v14 (cm-v19) — univers Creative manager + entretien simulé
+- Nouveau parcours `creatif` (contenu-creatif.js : CR1 rôle, CR2 brief, CR3 piloter une équipe, CR4 préparer l'entretien) et nouvel univers `crea` (couleur `indigo`, icône `cible`) ; PARCOURS_ESPACE.apprendre inclut `creatif`.
+- Entretien simulé = 3 scénarios thème « Entretien » (scenarios.js : entretien-rh, entretien-manager, entretien-dg), classés dans `crea` via SC_UNIVERS. Chemin : S'entraîner → univers Creative manager → Scénarios.
+- Sources ajoutées (sources.js) : apecDC, onisepDC, wttjTest, clickupEquipe, glassdoorCM. Aucun chiffre de salaire n'est affirmé dans le contenu.
+- moteur.js accepte `crea` ; tests : 54 leçons (dont final), 15 scénarios. e2e12.py (dans /home/claude/e2e, à recréer si perdu) joue les 3 manches.

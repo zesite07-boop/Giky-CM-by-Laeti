@@ -4,7 +4,7 @@ const assert = require('assert');
 const P = require('../pourcentages.js');
 require('../contenu.js'); require('../contenu-apprendre.js'); require('../contenu-entrainer.js');
 require('../contenu-business.js'); require('../contenu-clients.js'); require('../contenu-bonus.js');
-require('../contenu-calculs.js'); require('../contenu-expert.js'); require('../contenu-expert-2.js');
+require('../contenu-calculs.js'); require('../contenu-creatif.js'); require('../contenu-expert.js'); require('../contenu-expert-2.js');
 const C = globalThis.CMContenu, M = require('../moteur.js'), S = require('../sources.js');
 const near = (a, b, e) => assert(Math.abs(a - b) <= (e || 1e-9), `${a} ≈ ${b}`);
 

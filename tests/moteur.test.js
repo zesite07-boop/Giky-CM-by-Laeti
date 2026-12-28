@@ -3,10 +3,10 @@
 const assert = require('assert');
 require('../contenu.js'); require('../contenu-apprendre.js'); require('../contenu-entrainer.js');
 require('../contenu-business.js'); require('../contenu-clients.js'); require('../contenu-bonus.js'); require('../contenu-reseaux.js');
-require('../contenu-calculs.js'); require('../contenu-expert.js'); require('../contenu-expert-2.js');
+require('../contenu-calculs.js'); require('../contenu-creatif.js'); require('../contenu-expert.js'); require('../contenu-expert-2.js');
 const C = globalThis.CMContenu, M = require('../moteur.js'), S = require('../sources.js');
 const lecons = M.toutes(C);
-assert.strictEqual(C.lecons.length, 49, '29 leçons de base + 4 de calculs + 10 défis de pro + 3 réseaux pro + clipping');
+assert.strictEqual(C.lecons.length, 53, '49 leçons précédentes + 4 de creative manager');
 const ids = new Set();
 for (const l of lecons) {
   assert(!ids.has(l.id), 'id unique ' + l.id); ids.add(l.id);
@@ -42,7 +42,7 @@ const p = M.calculerPipeline(M.neuf().pipeline); assert(p && p.contactsNecessair
 const e = M.neuf(); e.reponses.t1q1 = 1; e.notes.t1 = { action: 'x', echeance: 'y', fait: true };
 const back = M.importer(JSON.stringify(e), C); assert.strictEqual(back.reponses.t1q1, 1); assert(back.notes.t1.fait);
 assert.throws(() => M.importer('{', C)); assert.throws(() => M.importer('{"version":9}', C));
-const pr = M.progression(C, back); assert.strictEqual(pr.total, 50);
+const pr = M.progression(C, back); assert.strictEqual(pr.total, 54);
 
 { // ---------- v2 : devises, outils, jeu ----------
 const near = (a, b, eps) => assert(Math.abs(a - b) < (eps || 0.01), `${a} ≈ ${b}`);
@@ -92,7 +92,7 @@ const v1 = { version: 1, vue: 'accueil', etape: 'cours', question: 0, focus: fal
 const pv1 = M.importer(JSON.stringify(v1), C); assert.strictEqual(pv1.reponses.t1q1, 1); assert.strictEqual(pv1.doc.lignes.length, 2);
 // Scénarios et ressources
 const SC = require('../scenarios.js'), RS = require('../ressources.js');
-assert.strictEqual(SC.length, 12); const sid = new Set();
+assert.strictEqual(SC.length, 15); const sid = new Set();
 for (const s of SC) { assert(!sid.has(s.id)); sid.add(s.id); assert(lecons.some(l => l.id === s.lecon), 'leçon scénario ' + s.id); assert.strictEqual(s.etapes.length, 3);
   for (const e of s.etapes) { assert.strictEqual(e.choix.length, 3); assert(e.choix.some(c => c[1] === 2), 'choix à 2 points ' + s.id); for (const c of e.choix) assert([0, 1, 2].includes(c[1])); } }
 for (const c of RS) for (const r of c.liens) assert(/^https:\/\//.test(r.url), 'https ' + r.url);

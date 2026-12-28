@@ -263,14 +263,15 @@
   }
   /* Espaces : chaque parcours de leçons appartient à un seul espace (Apprendre, S’entraîner ou Business). */
   /* Deux modes (Apprendre = leçons, S’entraîner = missions et défis) et deux domaines (Métier de CM, Business). */
-  const PARCOURS_ESPACE = { apprendre: ['apprendre', 'calculs', 'business', 'clients'], entrainer: ['entrainer', 'expert'], };
+  const PARCOURS_ESPACE = { apprendre: ['apprendre', 'calculs', 'business', 'clients', 'creatif'], entrainer: ['entrainer', 'expert'], };
   const UNIVERS = {
     cm: ['Métier de CM', 'Chaîne, communauté, contenu, modération', 'mauve', 'jeu'],
     com: ['Clients et vente', 'Prospecter, proposer, négocier', 'turquoise', 'cible'],
     fin: ['Finances et facturation', 'Statut, prix, impôts, factures', 'or', 'piece'],
-    calc: ['Calculs et pourcentages', 'Remises, hausses, de tête', 'cerise', 'calcul']
+    calc: ['Calculs et pourcentages', 'Remises, hausses, de tête', 'cerise', 'calcul'],
+    crea: ['Creative manager', 'Brief, équipe, portfolio, entretien', 'indigo', 'cible']
   };
-  const UNIVERS_PARCOURS = { apprendre: 'cm', entrainer: 'cm', expert: 'cm', clients: 'com', business: 'fin', calculs: 'calc' };
+  const UNIVERS_PARCOURS = { apprendre: 'cm', entrainer: 'cm', expert: 'cm', clients: 'com', business: 'fin', calculs: 'calc', creatif: 'crea' };
   const UNIVERS_FORCE = { x4: 'com', x5: 'com', x9: 'fin', b10: 'com', b11: 'com', b12: 'com' };
   const domaineLecon = l => l.id === 'final' ? null : (UNIVERS_FORCE[l.id] || UNIVERS_PARCOURS[l.parcours] || 'cm');
   const dansDomaine = l => l.id === 'final' || etat.domaine === 'tous' || domaineLecon(l) === etat.domaine;
@@ -543,7 +544,7 @@ ${selecteurDomaine()}
   }
 
   /* ---------- Scénarios ---------- */
-  const SC_UNIVERS = { 'Facturation': 'fin', 'Devises': 'fin', 'Trésorerie': 'fin', 'Vente': 'com', 'Influence': 'com', 'Organisation': 'cm' };
+  const SC_UNIVERS = { 'Facturation': 'fin', 'Devises': 'fin', 'Trésorerie': 'fin', 'Vente': 'com', 'Influence': 'com', 'Organisation': 'cm', 'Entretien': 'crea' };
   const scDomaine = () => SC.filter(s => { const l = toutes.find(x => x.id === s.lecon); return etat.domaine === 'tous' || (SC_UNIVERS[s.theme] || (l ? domaineLecon(l) : 'cm')) === etat.domaine; });
   function vueScenarios() {
     if (jeu) return jouerScenario();

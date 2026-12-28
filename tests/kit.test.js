@@ -29,7 +29,7 @@ assert.strictEqual(K.relanceDue('2026-11-08', 0, 'signe', '2026-12-30'), null);
 // Sauvegarde : kit et suivi validés à l'import
 require('../contenu.js'); require('../contenu-apprendre.js'); require('../contenu-entrainer.js');
 require('../contenu-business.js'); require('../contenu-clients.js'); require('../contenu-bonus.js'); require('../contenu-reseaux.js');
-require('../contenu-calculs.js'); require('../contenu-expert.js'); require('../contenu-expert-2.js');
+require('../contenu-calculs.js'); require('../contenu-creatif.js'); require('../contenu-expert.js'); require('../contenu-expert-2.js');
 const e = M.neuf(); e.kit.typeClient = 'marque'; e.kits = [{ id: 'k1', date: '2026-11-08', client: 'Studio X', contact: 'A', typeClient: 'marque', demande: 'audit', statut: 'relance', faites: 2 }];
 const n = M.normaliser(JSON.parse(JSON.stringify(e)), globalThis.CMContenu);
 assert.strictEqual(n.kit.typeClient, 'marque'); assert.strictEqual(n.kits.length, 1); assert.strictEqual(n.kits[0].faites, 2);
