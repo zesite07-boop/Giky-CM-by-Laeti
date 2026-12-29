@@ -164,3 +164,4 @@ Kit média Twitch et grille de tarifs, certificat imprimable, planning exporté 
 
 ## v16 (cm-v21) — simulation d'entretien
 - L'outil `entretien` s'appelle « Préparer mes entretiens ». Bouton « Lancer la simulation » (`data-at="simuler"`) : copie `CMAtelier.consigneSimulation` (poste, tour, langue, questions, mots-clés ; jamais les notes de candidature). L'entretien se joue dans un assistant IA externe.
+- cm-v22 : le service worker installe les fichiers avec `cache: 'reload'` et revalide avec `no-cache` (GitHub Pages garde 10 min en cache HTTP : une nouvelle version pouvait servir d'anciens fichiers).
