@@ -13,12 +13,13 @@
   const G = (typeof module === 'object' && module.exports) ? require('./gestion.js') : globalThis.CMGestion;
   const P = (typeof module === 'object' && module.exports) ? require('./pourcentages.js') : globalThis.CMPourcent;
   const KIT = (typeof module === 'object' && module.exports) ? require('./kit.js') : globalThis.CMKit;
+  const AT = (typeof module === 'object' && module.exports) ? require('./atelier.js') : globalThis.CMAtelier;
   const SEUIL = 80;
   const texte = (v, n) => typeof v === 'string' ? v.slice(0, n || 1500) : '';
   const nombre = (v, min, max) => typeof v === 'number' && Number.isFinite(v) && v >= min && v <= max;
 
   const DEVISES = ['EUR', 'USD', 'GBP'];
-  const OUTILS = ['kit', 'devises', 'cotis', 'revenu', 'treso', 'pipeline', 'budget', 'reporting', 'doc', 'recettes', 'plafonds', 'echeances', 'planning', 'contrat', 'efacture', 'pourcent'];
+  const OUTILS = ['kit', 'devises', 'cotis', 'revenu', 'treso', 'pipeline', 'budget', 'reporting', 'doc', 'recettes', 'plafonds', 'echeances', 'planning', 'contrat', 'efacture', 'pourcent', 'etude', 'brief', 'candidatures', 'entretien', 'ia'];
   const ID_RE = /^[A-Za-z0-9_-]{1,40}$/, ISO_RE = /^\d{4}-\d{2}-\d{2}$/;
   const SITUATIONS = ['franchise', 'tva-fr', 'ue-pro', 'hors-ue-pro'];
   function defauts() {
@@ -60,7 +61,7 @@
       reponses: {}, notes: {}, derniere: null,
       theme: null, aere: false, mascotte: true, energie: null, debut: '', sauvegarde: '', jours: [], outil: 'devises',
       scenarios: {}, eclair: { meilleur: 0, parties: 0, bonnes: 0 },
-      recettes: [], planning: [], revision: {}, kits: [], idees: [], echeancesFaites: [], suggestions: [], favoris: [], rappels: {}, domaine: 'cm',
+      recettes: [], planning: [], revision: {}, kits: [], idees: [], echeancesFaites: [], suggestions: [], favoris: [], rappels: {}, domaine: 'cm', atelier: AT.neuf(),
       revenu: { tjm: 250, jours: 3, semaines: 45, regime: 'bnc', vfl: false, acre: false, frais: 1200 },
       treso: { solde: 1500, provision: 28, depenses: 1600, ca: [2500, 900, 3200, 1800, 0, 2600] },
       pipeline: { contacts: 6, reponse: 25, rdv: 50, signature: 30, panier: 900, objectif: 3000 }
@@ -183,6 +184,7 @@
     out.debut = typeof obj.debut === 'string' && ISO_RE.test(obj.debut) ? obj.debut : '';
     out.sauvegarde = typeof obj.sauvegarde === 'string' && ISO_RE.test(obj.sauvegarde) ? obj.sauvegarde : '';
     out.outil = enumere(obj.outil, OUTILS, 'devises');
+    out.atelier = AT.normaliser(obj.atelier);
     if (Array.isArray(obj.jours)) out.jours = [...new Set(obj.jours.filter(j => typeof j === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(j)))].sort().slice(-400);
     if (obj.scenarios && typeof obj.scenarios === 'object' && !Array.isArray(obj.scenarios)) {
       for (const [k, v] of Object.entries(obj.scenarios).slice(0, 60)) {

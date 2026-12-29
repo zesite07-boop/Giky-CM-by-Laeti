@@ -251,7 +251,7 @@
     return `<div class="accueil-colonne"><h1 class="sr-only" tabindex="-1">Accueil du module community manager</h1>
       <div class="salut"><span class="logo-cm" aria-hidden="true">CM</span><div><p>Module community manager</p><strong>Salut Laetitia</strong></div></div>
       ${rappelSauvegarde()}
-      ${carteAlertes()}${carteRelances()}
+      ${carteAlertes()}${carteRelances()}${AT.carte()}
       <section class="energie-bloc"><h2>Ton énergie du jour ?</h2><div class="energie-choix" role="group" aria-label="Niveau d’énergie">${Object.entries(ENERGIES).map(([k, v]) => `<button class="energie-btn e-${k}" data-action="energie" data-energie="${k}" aria-pressed="${e === k}"><span class="barres" aria-hidden="true">${[1, 2, 3].map(i => `<i class="${i <= v[2] ? 'on' : ''}"></i>`).join('')}</span>${esc(v[0])}<small>${esc(v[1])}</small></button>`).join('')}</div><p class="petit energie-effet">${esc(EFFET_ENERGIE[e] || EFFET_ENERGIE.moyenne)}</p></section>
       <section class="prochaine" aria-label="Ta prochaine action"><span class="etiq">${esc(a.etiq)}</span><h2>${esc(a.titre)}</h2><p class="meta">${esc(a.meta)}</p><p>${esc(a.texte)}</p>
         <button class="bouton-cerise" data-view="${esc(a.vue)}">${esc(a.bouton)} ${icone('fleche', 20)}</button><button class="lien-action" data-action="sprint" data-minutes="10">Avec un minuteur de 10 minutes</button></section>
@@ -618,7 +618,7 @@ ${selecteurDomaine()}
       <p class="taux-croises" id="taux-croises">${tauxCroises()}</p>
       <p class="minuscule">Le bouton interroge un service public de taux (Frankfurter, données BCE) : c’est la seule requête réseau du module. Taux de référence publiés vers 16 h les jours ouvrés.</p></section>`;
   }
-  const ONGLETS = [['kit', 'Kit prospect'], ['suivi', 'Suivi clients'], ['pourcent', 'Pourcentages'], ['devises', 'Convertir'], ['cotis', 'Cotisations'], ['revenu', 'Tarif → revenu'], ['treso', 'Trésorerie'], ['pipeline', 'Prospection'], ['budget', 'Budget'], ['reporting', 'Reporting'], ['doc', 'Devis & facture'], ['recettes', 'Livre des recettes'], ['plafonds', 'Plafonds'], ['echeances', 'Échéances'], ['planning', 'Planning'], ['contrat', 'Contrat & CGV'], ['efacture', 'Facture électronique']];
+  const ONGLETS = [['kit', 'Kit prospect'], ['suivi', 'Suivi clients'], ['pourcent', 'Pourcentages'], ['devises', 'Convertir'], ['cotis', 'Cotisations'], ['revenu', 'Tarif → revenu'], ['treso', 'Trésorerie'], ['pipeline', 'Prospection'], ['budget', 'Budget'], ['reporting', 'Reporting'], ['etude', 'Études de cas'], ['brief', 'Briefs'], ['candidatures', 'Mes candidatures'], ['entretien', 'Entretiens'], ['ia', 'IA : me former et travailler'], ['doc', 'Devis & facture'], ['recettes', 'Livre des recettes'], ['plafonds', 'Plafonds'], ['echeances', 'Échéances'], ['planning', 'Planning'], ['contrat', 'Contrat & CGV'], ['efacture', 'Facture électronique']];
 
   function resultatDevises() {
     const eur = M.enEuros(conv.montant, conv.devise, T());
@@ -1116,6 +1116,9 @@ Décision pour le mois prochain : ${r.decision || 'à compléter'}`;
 
   const OUTIL_RENDU = { kit: [outilKit, resultatKit], suivi: [outilSuivi, () => ''], pourcent: [outilPourcent, resultatPourcent], devises: [outilDevises, resultatDevises], cotis: [outilCotis, resultatCotis], revenu: [outilRevenu, resultatRevenu], treso: [outilTreso, resultatTreso], pipeline: [outilPipeline, resultatPipeline], budget: [outilBudget, resultatBudget], reporting: [outilReporting, resultatReporting], doc: [outilDoc, resultatDoc], recettes: [outilRecettes, resultatRecettes], plafonds: [outilPlafonds, resultatPlafonds], echeances: [outilEcheances, resultatEcheances], planning: [outilPlanning, resultatPlanning], contrat: [outilContrat, resultatContrat], efacture: [outilEfacture, resultatEfacture] };
 
+  const AT = window.CMAtelierUI({ etat: () => etat, esc, render: f => render(f), ouvrir: v => ouvrir(v), sauver: () => sauver(), toast: (t, c) => toast(t, c), telecharger: (c, t, n) => telecharger(c, t, n), confirmer: (m, l) => confirmer(m, l), id: () => nouvelId(), auj: () => aujourdhui(), dateFr: d => dateFr(d), largeurs: r => largeurs(r) });
+  Object.assign(OUTIL_RENDU, AT.outils);
+
   /* ---------- Kit de prospection : générateur, copie, suivi des relances ---------- */
   const textareaKit = (id, texte, lignes) => `<textarea id="${id}" readonly rows="${lignes}">${esc(texte)}</textarea>`;
   /* Kit prospect en 4 étapes : une par écran (le client, toi, tes tarifs, ton kit). */
@@ -1187,6 +1190,8 @@ Décision pour le mois prochain : ${r.decision || 'à compléter'}`;
   /* ---------- Boîte à outils : quatre familles ---------- */
   const FAMILLES = [
     ['ventes', 'cible', 'Clients et vente', 'Kit prospect, suivi des clients, prospection, contrat', ['kit', 'suivi', 'pipeline', 'contrat'], 'outils', 'com'],
+    ['livrables', 'livre', 'Cas et briefs', 'Simulateur d’étude de cas, briefs, livrables client', ['etude', 'brief'], 'outils', 'crea'],
+    ['carriere', 'etoile', 'Emploi et IA', 'Candidatures, entretiens, consignes IA', ['candidatures', 'entretien', 'ia'], 'outils', 'crea'],
     ['regles', 'balance', 'Statut et impôts', 'Cotisations, tarif, plafonds, échéances', ['cotis', 'revenu', 'plafonds', 'echeances', 'efacture'], 'outils', 'fin'],
     ['argent', 'piece', 'Facturation et argent', 'Devis et facture, recettes, trésorerie, budget', ['doc', 'recettes', 'treso', 'budget'], 'outils', 'fin'],
     ['travail', 'calcul', 'Calculs et devises', 'Pourcentages, convertisseur de devises', ['pourcent', 'devises'], 'outils', 'calc'],
@@ -1209,7 +1214,7 @@ Décision pour le mois prochain : ${r.decision || 'à compléter'}`;
   /* Outils : un seul endroit. Cinq familles rangées par univers, puis veille et ressources du métier. */
   function simulateurs() {
     return `<header class="en-tete"><p class="sur-titre">Outils</p><h1 tabindex="-1">Mes outils</h1><p class="intro">Calculateurs, modèles et suivis, rangés par univers comme les leçons et les quiz.</p></header>
-      ${carteAlertes()}${carteRelances()}${panneauOutils('outils')}
+      ${carteAlertes()}${carteRelances()}${AT.carte()}${panneauOutils('outils')}
       <h2 class="titre-section">Veille et ressources du métier</h2><div class="grille-jeux">${tuile('veille', 'mauve', 'veille', 'Veille', veilleResume())}${tuile('ressources', 'turquoise', 'etoile', 'Ressources', `${RS.reduce((n, c) => n + c.liens.length, 0)} outils et liens triés`)}</div>`;
   }
 

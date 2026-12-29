@@ -728,3 +728,27 @@ html[data-theme="sombre"] .u-mauve{--uc:#c9a6f5;--uf:#2d2147}html[data-theme="so
 
 /* v14 : univers Creative manager */
 .u-indigo{--uc:#2f4fb3;--uf:#e6ecfb}html[data-theme="sombre"] .u-indigo{--uc:#a9bdf5;--uf:#1c2747}
+
+/* ---------- Atelier : études de cas, briefs, candidatures, entretiens, IA ---------- */
+.panneau-outil textarea[data-at-champ],.panneau-outil textarea[data-at-cand],.panneau-outil textarea[data-at-rep],.panneau-outil .champ input,.panneau-outil .champ select,.panneau-outil .at-fiche input,.at-ligne input{width:100%;min-width:0;padding:var(--s3);min-height:44px;border:1px solid var(--ligne);border-radius:10px;background:var(--surface);color:var(--encre);font:inherit}
+.at-choix{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s4) 0}
+.at-chiffres{border:1px solid var(--ligne);border-radius:12px;padding:var(--s4);margin-top:var(--s5)}.at-chiffres legend{font-weight:700;padding:0 var(--s2)}
+.at-ligne{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:var(--s2);margin-bottom:var(--s2)}
+.at-jauge{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin:var(--s4) 0}
+.at-piste{flex:1 1 120px;height:10px;border-radius:99px;background:var(--fond);border:1px solid var(--ligne);overflow:hidden}.at-piste>span{display:block;height:100%;background:var(--turquoise)}
+.at-livrable{border:1px solid var(--ligne);border-radius:12px;padding:var(--s5);background:var(--surface);overflow-wrap:anywhere}
+.at-livrable h4{margin:var(--s4) 0 var(--s1);color:var(--accent)}.at-livrable p{margin:2px 0}
+.at-mention{border-left:4px solid var(--or-vif);padding:var(--s2) var(--s3);background:var(--fond);border-radius:6px;font-size:var(--text-sm);margin:var(--s3) 0}
+.at-liste{display:flex;flex-direction:column;gap:var(--s3);margin-top:var(--s4)}
+.at-fiche{border:1px solid var(--ligne);border-radius:12px;padding:var(--s3) var(--s4)}.at-fiche summary{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;cursor:pointer;min-height:44px}
+.at-question{border:2px solid var(--accent-clair);border-radius:14px;padding:var(--s5)}.at-question textarea{display:block;margin-top:var(--s2)}
+.at-prompts{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--s3);margin:var(--s3) 0 var(--s5)}
+.at-prompt{border:1px solid var(--ligne);border-radius:12px;padding:var(--s4)}.at-prompt .actions{margin-top:var(--s3)}.at-consigne{white-space:pre-wrap;font-size:var(--text-sm)}
+@media(max-width:520px){.at-ligne{grid-template-columns:1fr 1fr auto}.at-ligne input:first-child{grid-column:1/-1}}
+@media print{
+  body.impression-atelier .zone>*:not(main),body.impression-atelier main>*:not(.panneau-outil),body.impression-atelier .rail,body.impression-atelier .bas{display:none!important}
+  body.impression-atelier main>.panneau-outil{display:block!important;border:0;padding:0}
+  body.impression-atelier .panneau-outil>*:not([id^="resultat-"]){display:none!important}
+  body.impression-atelier .at-jauge{display:none}
+  body.impression-atelier .at-livrable{border:0;padding:0}
+}

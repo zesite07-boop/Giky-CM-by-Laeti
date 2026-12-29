@@ -152,3 +152,12 @@ Kit média Twitch et grille de tarifs, certificat imprimable, planning exporté 
 - Entretien simulé = 3 scénarios thème « Entretien » (scenarios.js : entretien-rh, entretien-manager, entretien-dg), classés dans `crea` via SC_UNIVERS. Chemin : S'entraîner → univers Creative manager → Scénarios.
 - Sources ajoutées (sources.js) : apecDC, onisepDC, wttjTest, clickupEquipe, glassdoorCM. Aucun chiffre de salaire n'est affirmé dans le contenu.
 - moteur.js accepte `crea` ; tests : 54 leçons (dont final), 15 scénarios. e2e12.py (dans /home/claude/e2e, à recréer si perdu) joue les 3 manches.
+
+## v15 (cm-v20) — atelier : cas, briefs, candidatures, entretiens, IA
+- `atelier.js` (UMD `CMAtelier`, calculs purs, testé : tests/atelier.test.js) + `atelier-ui.js` (`CMAtelierUI`, écrans et actions en `data-at`, pour ne pas croiser `data-action`/`data-sim`).
+- Deux familles dans Outils (univers `crea`) : « Cas et briefs » (`etude`, `brief`) et « Emploi et IA » (`candidatures`, `entretien`, `ia`).
+- État facultatif `atelier` {cas, briefs, candidatures, prep}, validé par `CMAtelier.normaliser` (anciennes sauvegardes acceptées).
+- Livrables : aperçu en direct, copier, .txt, impression (`body.impression-atelier`). Une simulation est toujours annoncée comme telle.
+- Candidatures : relance J+7, alerte sur l'accueil et les Outils, seuil Royaume-Uni 41 700 £ (vérifié le 29/12/2026, `SEUIL_UK`), export CSV. Distinct de « Suivi clients » (kits).
+- Entretiens : questions par piste et par tour, fiche de réponses ; renvoie aux 3 scénarios d'entretien existants (pas de doublon).
+- Tests navigateur : /home/claude/e2e/atelier.py et offline.py (à recréer si perdus).
