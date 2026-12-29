@@ -742,6 +742,7 @@ html[data-theme="sombre"] .u-mauve{--uc:#c9a6f5;--uf:#2d2147}html[data-theme="so
 .at-liste{display:flex;flex-direction:column;gap:var(--s3);margin-top:var(--s4)}
 .at-fiche{border:1px solid var(--ligne);border-radius:12px;padding:var(--s3) var(--s4)}.at-fiche summary{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;cursor:pointer;min-height:44px}
 .at-question{border:2px solid var(--accent-clair);border-radius:14px;padding:var(--s5)}.at-question textarea{display:block;margin-top:var(--s2)}
+.at-simu{border:2px solid var(--accent);border-radius:14px;padding:var(--s5);margin-top:var(--s6)}.at-simu .actions{margin-top:var(--s4)}
 .at-prompts{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--s3);margin:var(--s3) 0 var(--s5)}
 .at-prompt{border:1px solid var(--ligne);border-radius:12px;padding:var(--s4)}.at-prompt .actions{margin-top:var(--s3)}.at-consigne{white-space:pre-wrap;font-size:var(--text-sm)}
 @media(max-width:520px){.at-ligne{grid-template-columns:1fr 1fr auto}.at-ligne input:first-child{grid-column:1/-1}}

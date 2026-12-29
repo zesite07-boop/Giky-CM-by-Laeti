@@ -92,6 +92,23 @@
   }
   const clePrep = (idCand, piste, round) => `${idCand || piste}_${round}`;
 
+  /* Consigne pour jouer l'entretien avec un assistant IA. Les notes de la candidature (contacts) n'y vont jamais. */
+  function consigneSimulation(o) {
+    const nom = (t, v) => (t.find(x => x[0] === v) || t[0])[1];
+    const en = o.langue === 'en';
+    const poste = o.poste || nom(PISTES, o.piste === 'autre' ? 'social' : o.piste);
+    const qs = questions(o.piste, o.round);
+    const reponses = qs.map((q, i) => o.reponses && String(o.reponses[i] || '').trim() ? `- ${q[en ? 1 : 0]}\n  Mes mots-clés : ${String(o.reponses[i]).trim()}` : `- ${q[en ? 1 : 0]}`).join('\n');
+    return [
+      `Joue un recruteur et fais-moi passer un entretien pour le poste « ${poste} »${o.entreprise ? ` chez ${o.entreprise}` : ''} (tour : ${nom(ROUNDS, o.round)}).`,
+      en ? 'Mène l’entretien en anglais. Après chaque réponse, propose une meilleure formulation d’une phrase.' : 'Mène l’entretien en français.',
+      'Règles : une seule question à la fois, puis attends ma réponse. Si ma réponse est vague ou sans exemple, relance-moi comme le ferait un recruteur. Ne me donne pas la réponse à ma place et n’invente aucune expérience pour moi.',
+      'Au bout de 8 échanges, ou quand j’écris « bilan » : note sur 10, 3 points forts, 3 points à corriger, et la question à retravailler en priorité.',
+      `Appuie-toi sur ces questions, dans l’ordre que tu veux, et ajoute tes relances :\n${reponses}`,
+      'Si je colle l’annonce après ce message, adapte tes questions. Commence maintenant par te présenter en une phrase et pose ta première question.'
+    ].join('\n\n');
+  }
+
   const exemplesCas = () => [
     { nom: 'Lancement d’un jeu indé', mode: 'simulation', client: 'Studio Nébula (fictif)', contexte: 'Jeu de gestion spatiale qui sort dans 6 semaines. Compte TikTok vide, Discord de 120 membres.', objectif: 'Atteindre 500 membres Discord avant la sortie.', cible: 'Joueurs PC de 18 à 30 ans, fans de jeux de gestion.', idee: '', actions: '', roles: '', budget: '1 500 € sur 6 semaines', apprentissage: '', chiffres: [{ nom: 'Membres Discord', avant: '120', apres: '500' }, { nom: 'Vues moyennes par clip', avant: '0', apres: '3000' }] },
     { nom: 'Relancer une chaîne Twitch', mode: 'simulation', client: 'Chaîne de Lou (fictive)', contexte: 'Streameuse qui perd des spectateurs depuis 3 mois, sans clips ni planning fixe.', objectif: 'Passer de 40 à 70 spectateurs moyens en 2 mois.', cible: 'Public francophone du soir.', idee: '', actions: '', roles: '', budget: '600 € par mois', apprentissage: '', chiffres: [{ nom: 'Spectateurs moyens', avant: '40', apres: '70' }, { nom: 'Clips publiés par semaine', avant: '0', apres: '4' }] },
@@ -203,5 +220,5 @@
     }
     return out;
   }
-  return { CHAMPS_CAS, CHAMPS_BRIEF, MODES_CAS, STATUTS, PISTES, PAYS, ROUNDS, PROMPTS, ROUTINE, GARDE_FOUS, SEUIL_UK, questions, clePrep, exemplesCas, evolution, completudeCas, completudeBrief, livrableCas, livrableBrief, texteLivrable, suite, alerteSalaire, csvCandidatures, ajouterJours, neuf, normaliser };
+  return { CHAMPS_CAS, CHAMPS_BRIEF, MODES_CAS, STATUTS, PISTES, PAYS, ROUNDS, PROMPTS, ROUTINE, GARDE_FOUS, SEUIL_UK, questions, clePrep, consigneSimulation, exemplesCas, evolution, completudeCas, completudeBrief, livrableCas, livrableBrief, texteLivrable, suite, alerteSalaire, csvCandidatures, ajouterJours, neuf, normaliser };
 }));

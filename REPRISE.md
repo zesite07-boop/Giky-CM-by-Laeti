@@ -161,3 +161,6 @@ Kit média Twitch et grille de tarifs, certificat imprimable, planning exporté 
 - Candidatures : relance J+7, alerte sur l'accueil et les Outils, seuil Royaume-Uni 41 700 £ (vérifié le 29/12/2026, `SEUIL_UK`), export CSV. Distinct de « Suivi clients » (kits).
 - Entretiens : questions par piste et par tour, fiche de réponses ; renvoie aux 3 scénarios d'entretien existants (pas de doublon).
 - Tests navigateur : /home/claude/e2e/atelier.py et offline.py (à recréer si perdus).
+
+## v16 (cm-v21) — simulation d'entretien
+- L'outil `entretien` s'appelle « Préparer mes entretiens ». Bouton « Lancer la simulation » (`data-at="simuler"`) : copie `CMAtelier.consigneSimulation` (poste, tour, langue, questions, mots-clés ; jamais les notes de candidature). L'entretien se joue dans un assistant IA externe.

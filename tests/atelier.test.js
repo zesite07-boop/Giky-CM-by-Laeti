@@ -39,4 +39,7 @@ assert.deepStrictEqual(n.atelier.prep.a1_rh, { reponses: ['oui', '', '', ''], no
 assert.strictEqual(n.outil, 'candidatures'); assert.deepStrictEqual(n.favoris, ['candidatures', 'ia']);
 const v = M.neuf(); delete v.atelier;
 assert.deepStrictEqual(M.importer(JSON.stringify(v), C).atelier, A.neuf());
+const s = A.consigneSimulation({ entreprise: 'IGN', poste: 'SMM', piste: 'social', round: 'manager', langue: 'en', reponses: ['mes canaux'] });
+assert(s.includes('chez IGN') && s.includes('en anglais') && s.includes('mes canaux') && s.includes('How would you build'));
+assert(!/undefined|null/.test(A.consigneSimulation({ piste: 'autre', round: 'rh', langue: 'fr' })));
 console.log('atelier : OK');

@@ -4,7 +4,7 @@
   root.CMAtelierUI = function (x) {
     const A = root.CMAtelier, esc = x.esc;
     const E = () => x.etat().atelier;
-    const sel = { cas: null, brief: null, cand: null, liv: 'etude', livB: 'interne', prepCand: '', piste: 'social', round: 'rh', idx: 0, cache: true, filtre: 'actives' };
+    const sel = { cas: null, brief: null, cand: null, liv: 'etude', livB: 'interne', prepCand: '', piste: 'social', round: 'rh', idx: 0, cache: true, filtre: 'actives', langue: 'fr' };
     const trouve = (liste, id) => liste.find(o => o.id === id) || liste[0] || null;
     const casActif = () => trouve(E().cas, sel.cas), briefActif = () => trouve(E().briefs, sel.brief);
     const opts = (liste, v) => liste.map(([k, n]) => `<option value="${esc(k)}" ${k === v ? 'selected' : ''}>${esc(n)}</option>`).join('');
@@ -78,12 +78,16 @@
       if (!p) { p = { reponses: ['', '', '', ''], notes: [0, 0, 0, 0] }; if (cree) E().prep[k] = p; }
       return p;
     }
+    function consigne() {
+      const c = E().candidatures.find(y => y.id === sel.prepCand), p = prep(false);
+      return A.consigneSimulation({ entreprise: c && c.entreprise, poste: c && c.poste, piste: sel.piste, round: sel.round, langue: sel.langue, reponses: p.reponses });
+    }
     function outilEntretien() {
       const cands = E().candidatures, c = cands.find(y => y.id === sel.prepCand);
       if (!c) sel.prepCand = ''; else sel.piste = c.piste;
       const qs = A.questions(sel.piste, sel.round), i = sel.idx = Math.min(sel.idx, qs.length - 1), q = qs[i], p = prep(false);
       const pretes = p.notes.slice(0, qs.length).filter(n => n === 3).length;
-      return `<p class="petit">Choisis le poste et le tour. Réponds à voix haute, écris l’essentiel, puis note-toi.</p>
+      return `<p class="petit">1. Prépare tes réponses ici. 2. Lance la simulation : un assistant IA joue le recruteur.</p>
         <div class="calcul-champs deux"><div><label for="at-prep-cand">Poste visé</label><select id="at-prep-cand" data-at-sel="prep">${opts([['', 'Entraînement libre'], ...cands.map(y => [y.id, `${y.entreprise || '?'} · ${y.poste || '?'}`])], sel.prepCand)}</select></div>
         ${sel.prepCand ? '' : `<div><label for="at-prep-piste">Type de poste</label><select id="at-prep-piste" data-at-sel="piste">${opts(A.PISTES, sel.piste)}</select></div>`}</div>
         ${onglets('round', A.ROUNDS, sel.round)}
@@ -93,6 +97,10 @@
           <label for="at-reponse">Ta réponse, en mots-clés</label><textarea id="at-reponse" rows="5" maxlength="1200" data-at-rep="${i}">${esc(p.reponses[i])}</textarea>
           ${onglets('noter', [['1', 'À retravailler'], ['2', 'Moyen'], ['3', 'Prête']], String(p.notes[i]))}</div>
         <div class="actions">${i > 0 ? bouton('q-prec', '← Précédente') : ''}${i < qs.length - 1 ? bouton('q-suiv', 'Suivante →', 'primaire') : ''}${bouton('copier-prep', 'Copier ma fiche')}</div>
+        <section class="at-simu"><h3>Simulation avec un recruteur IA</h3>
+          <p class="petit">Le bouton copie tout : poste, tour, questions et tes mots-clés. Ouvre un assistant, colle, réponds à l’écrit ou en vocal. Tape « bilan » pour finir.</p>
+          <div class="champ"><label for="at-prep-langue">Langue de l’entretien</label><select id="at-prep-langue" data-at-sel="langue">${opts([['fr', 'Français'], ['en', 'Anglais']], sel.langue)}</select></div>
+          <div class="actions">${bouton('simuler', 'Lancer la simulation (copier)', 'primaire')}<a class="bouton" href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">Ouvrir Claude</a><a class="bouton" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Ouvrir ChatGPT</a></div></section>
         <p class="petit">Mise en situation à choix : <button type="button" class="lien-action" data-at="scenarios">les 3 manches d’entretien simulé</button> (univers Creative manager).</p>`;
     }
     /* ---- IA ---- */
@@ -158,6 +166,7 @@
       if (a === 'indice') { sel.cache = false; return x.render('#at-reponse'); }
       if (a === 'noter') { prep(true).notes[sel.idx] = Number(v); return x.render(`[data-at="noter"][data-v="${v}"]`); }
       if (a === 'q-suiv' || a === 'q-prec') { sel.idx = Math.max(0, Math.min(3, sel.idx + (a === 'q-suiv' ? 1 : -1))); sel.cache = true; return x.render('#at-reponse'); }
+      if (a === 'simuler') return copier(consigne(), 'Copié. Ouvre un assistant et colle.');
       if (a === 'copier-prep') {
         const c = E().candidatures.find(y => y.id === sel.prepCand);
         const t = [`Entretien ${c ? c.entreprise + ' · ' + c.poste : ''}`, ...A.ROUNDS.map(([r, n]) => { const p = E().prep[A.clePrep(sel.prepCand, sel.piste, r)]; return `\n${n.toUpperCase()}\n` + A.questions(sel.piste, r).map((q, i) => `- ${q[0]}\n  ${p && p.reponses[i] ? p.reponses[i] : '(à préparer)'}`).join('\n'); })].join('\n');
